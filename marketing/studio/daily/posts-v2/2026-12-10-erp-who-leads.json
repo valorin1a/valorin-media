@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-10-erp-who-leads",
+ "date": "2026-12-10",
+ "series": "ERP Advisory (weekly service post)",
+ "service": "ERP Advisory",
+ "format": "split question + illustrative sign-off document",
+ "video": {
+  "hookBg": "sand",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "ERP ADVISORY · 10 DEC 2026",
+    "head": "Finance or *IT*?",
+    "lines": [
+     {
+      "say": "Should finance or I.T. lead your E.R.P. project?",
+      "cap": "Should *finance* or *IT* lead your ERP project?"
+     },
+     {
+      "say": "In our view, finance owns the decisions, and I.T. owns the system.",
+      "cap": "Finance owns *decisions*. IT owns the *system*."
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "kicker": "ILLUSTRATIVE SIGN-OFF SHEET",
+    "head": "Finance *signs off*",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "FINANCE SIGN-OFF",
+      "sub": "Illustrative · not a real company",
+      "rows": [
+       [
+        "Chart of accounts",
+        "Before configuration"
+       ],
+       [
+        "Tax codes",
+        "Before configuration"
+       ],
+       [
+        "Customer data rules",
+        "Named owner"
+       ],
+       [
+        "Board reports",
+        "Agreed layouts"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good"
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "good"
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 2,
+      "cls": "good"
+     },
+     {
+      "at": 3,
+      "doc": 0,
+      "row": 3,
+      "cls": "good"
+     }
+    ],
+    "src": "Illustrative checklist, not a real company.",
+    "lines": [
+     {
+      "say": "So finance signs off the chart of accounts.",
+      "cap": "Sign off the *chart of accounts*."
+     },
+     {
+      "say": "The tax codes.",
+      "cap": "Then the *tax codes*."
+     },
+     {
+      "say": "The customer data rules.",
+      "cap": "Then *customer data* rules."
+     },
+     {
+      "say": "And the reports the board will read.",
+      "cap": "And the *board reports*."
+     }
+    ]
+   },
+   {
+    "type": "hook",
+    "kicker": "A DATE TO PLAN AROUND",
+    "head": "*1 July 2027*",
+    "sub": "E-invoicing, in scope, below AED 50m: ASP by 31 March 2027. Ministerial Decision No. 244 of 2025, Art. 5(1)(b), UAE Ministry of Finance.",
+    "subAt": 0,
+    "lines": [
+     {
+      "say": "In-scope businesses below fifty million dirhams in revenue appoint an A.S.P. by the thirty-first of March, and implement e-invoicing by the first of July, twenty twenty-seven.",
+      "cap": "Below *AED 50m*, in scope: ASP by *31 March*, live by *1 July 2027*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ERP ADVISORY",
+    "q": "Who *signs off?*",
+    "lines": [
+     {
+      "say": "Planning an E.R.P. project? Send us a WhatsApp, and we'll map the sign-offs with you.",
+      "cap": "Planning ERP? Send us a *WhatsApp*."
+     }
+    ],
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Oracle is a registered trademark of Oracle and/or its affiliates. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Illustrative checklist, not a real company."
+   }
+  ]
+ }
+}

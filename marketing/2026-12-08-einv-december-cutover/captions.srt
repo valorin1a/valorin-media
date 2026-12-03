@@ -1,0 +1,31 @@
+1
+00:00:00,060 --> 00:00:04,554
+December leave can empty your plan.
+
+2
+00:00:04,674 --> 00:00:09,937
+In scope, AED 50m or more?
+
+3
+00:00:10,057 --> 00:00:15,348
+Implement by 1 January 2027.
+
+4
+00:00:15,468 --> 00:00:19,419
+Who releases the first invoice?
+
+5
+00:00:19,539 --> 00:00:21,790
+Who watches for errors?
+
+6
+00:00:21,910 --> 00:00:23,617
+Who approves a fix?
+
+7
+00:00:23,737 --> 00:00:27,330
+Check names against leave.
+
+8
+00:00:27,450 --> 00:00:32,653
+Planning cut-over? Send us a WhatsApp.

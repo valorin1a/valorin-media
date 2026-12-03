@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-08-einv-december-cutover",
+ "date": "2026-12-08",
+ "series": "E-Invoicing Brief (weekly service post)",
+ "service": "E-Invoicing Brief",
+ "format": "hook + illustrative rota document",
+ "video": {
+  "hookBg": "navy",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "E-INVOICING BRIEF · 8 DEC 2026",
+    "head": "Who's on duty at *go-live*?",
+    "lines": [
+     {
+      "say": "December leave can quietly empty your e-invoicing plan.",
+      "cap": "December *leave* can empty your plan."
+     }
+    ]
+   },
+   {
+    "type": "hook",
+    "kicker": "THE DATE",
+    "head": "*1 January 2027*",
+    "sub": "In scope, revenue AED 50m or more. Ministerial Decision No. 244 of 2025, as amended, UAE Ministry of Finance.",
+    "subAt": 0,
+    "lines": [
+     {
+      "say": "In-scope businesses with revenue of fifty million dirhams or more",
+      "cap": "In scope, *AED 50m* or more?"
+     },
+     {
+      "say": "implement e-invoicing by the first of January, twenty twenty-seven.",
+      "cap": "Implement by *1 January 2027*."
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "kicker": "ILLUSTRATIVE ROTA",
+    "head": "Cut-over *rota*",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "GO-LIVE ROTA",
+      "sub": "Illustrative · not a real company",
+      "rows": [
+       [
+        "First live invoice",
+        "Name and backup"
+       ],
+       [
+        "Error watch",
+        "Name and backup"
+       ],
+       [
+        "Fix approval",
+        "Name and backup"
+       ],
+       [
+        "Leave calendar",
+        "Checked against rota"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good"
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "good"
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 2,
+      "cls": "good"
+     },
+     {
+      "at": 3,
+      "doc": 0,
+      "row": 3,
+      "cls": "good"
+     }
+    ],
+    "src": "Illustrative checklist, not a real company.",
+    "lines": [
+     {
+      "say": "We'd name who releases the first live invoice.",
+      "cap": "Who releases the *first invoice*?"
+     },
+     {
+      "say": "Who watches for errors that day.",
+      "cap": "Who *watches* for errors?"
+     },
+     {
+      "say": "Who can approve a fix.",
+      "cap": "Who *approves* a fix?"
+     },
+     {
+      "say": "Then check every name against the leave calendar.",
+      "cap": "Check names against *leave*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING",
+    "q": "Rota *agreed?*",
+    "lines": [
+     {
+      "say": "Planning your cut-over? Send us a WhatsApp, and we'll check the rota with you.",
+      "cap": "Planning cut-over? Send us a *WhatsApp*."
+     }
+    ],
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Illustrative checklist, not a real company."
+   }
+  ]
+ }
+}

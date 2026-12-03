@@ -1,0 +1,31 @@
+1
+00:00:00,060 --> 00:00:04,609
+Should finance or IT lead your ERP project?
+
+2
+00:00:04,729 --> 00:00:10,426
+Finance owns decisions. IT owns the system.
+
+3
+00:00:10,546 --> 00:00:13,805
+Sign off the chart of accounts.
+
+4
+00:00:13,925 --> 00:00:15,426
+Then the tax codes.
+
+5
+00:00:15,546 --> 00:00:18,046
+Then customer data rules.
+
+6
+00:00:18,166 --> 00:00:20,798
+And the board reports.
+
+7
+00:00:20,918 --> 00:00:34,971
+Below AED 50m, in scope: ASP by 31 March, live by 1 July 2027.
+
+8
+00:00:35,091 --> 00:00:41,472
+Planning ERP? Send us a WhatsApp.
