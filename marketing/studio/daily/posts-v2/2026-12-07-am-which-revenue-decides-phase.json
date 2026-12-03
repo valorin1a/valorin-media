@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-07-am-which-revenue-decides-phase",
+ "date": "2026-12-07",
+ "service": "E-invoicing readiness",
+ "format": "quiz + checklist",
+ "video": {
+  "hookBg": "navy",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "QUICK QUIZ · 7 DEC 2026",
+    "head": "Which revenue sets your *phase?*",
+    "lines": [
+     {
+      "say": "Which revenue figure decides your e-invoicing phase?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "quiz",
+    "kicker": "QUICK QUIZ",
+    "q": "Which *counts?*",
+    "options": [
+     "Sales budget",
+     "Latest accounts",
+     "Last month x 12"
+    ],
+    "answer": 1,
+    "optsAt": 0,
+    "revealAt": 1,
+    "lines": [
+     {
+      "say": "Budget, accounts, or last month times twelve?",
+      "cap": "*Budget*, accounts, or last month x 12?",
+      "pause": 2.4
+     },
+     {
+      "say": "Gross income in your latest accounting period, from your financial statements.",
+      "cap": "Latest accounting period, from your *financial statements*."
+     },
+     {
+      "say": "Under fifty million dirhams and in scope? Appoint your A.S.P. by the thirty-first of March.",
+      "cap": "In scope, under AED 50m: ASP by *31 Mar 2027* (MD 244/2025)."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "WHAT WE'D CONFIRM",
+    "head": "For each *entity:*",
+    "items": [
+     {
+      "t": "Latest accounting period",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Revenue per the statements",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Phase and owner, in writing",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Which period is your latest?",
+      "cap": "Which period is your *latest*?"
+     },
+     {
+      "say": "What revenue do its statements show?",
+      "cap": "What do the *statements* show?"
+     },
+     {
+      "say": "Then record the phase and an owner.",
+      "cap": "Record the *phase* and an owner."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Is your phase *confirmed?*",
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our readiness work starts there.",
+      "cap": "Our *readiness* work starts there."
+     },
+     {
+      "say": "Near the line? Send us a WhatsApp.",
+      "cap": "Near the line? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

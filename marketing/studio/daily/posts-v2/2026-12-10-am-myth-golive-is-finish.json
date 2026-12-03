@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-10-am-myth-golive-is-finish",
+ "date": "2026-12-10",
+ "service": "E-invoicing readiness",
+ "format": "myth/fact split + whiteboard-free checklist",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "MYTH OR FACT · 10 DEC 2026",
+    "head": "Go-live means *finished?*",
+    "lines": [
+     {
+      "say": "Your e-invoicing is live. Is the project really finished?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "kicker": "OUR VIEW",
+    "myth": "Go-live is the *finish line.*",
+    "verdict": "MYTH",
+    "fact": "It's where *daily ownership* starts.",
+    "src": "In scope, revenue below AED 50m: ASP by 31 Mar 2027, live by 1 Jul 2027. Ministerial Decision No. 244 of 2025, Art. 5(1)(b).",
+    "strikeAt": 0,
+    "factAt": 1,
+    "lines": [
+     {
+      "say": "In our view, that's a myth.",
+      "cap": "In our view: *myth*."
+     },
+     {
+      "say": "Go-live is where daily ownership starts.",
+      "cap": "Go-live starts *daily ownership*."
+     },
+     {
+      "say": "In scope and under fifty million dirhams? Go-live is by the first of July twenty twenty-seven.",
+      "cap": "In scope, under AED 50m: live by *1 Jul 2027*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "PLAN FOR WEEK ONE",
+    "head": "Give *three* jobs an owner:",
+    "items": [
+     {
+      "t": "Rejected invoices, daily",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Customer data fixes",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Monthly match to the ledger",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Someone checks rejected invoices daily.",
+      "cap": "Check *rejections* daily."
+     },
+     {
+      "say": "Someone fixes customer data at source.",
+      "cap": "Fix *customer data* at source."
+     },
+     {
+      "say": "And someone matches invoices to the ledger monthly.",
+      "cap": "Match to the *ledger* monthly."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Who owns *week one?*",
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our readiness work plans past go-live.",
+      "cap": "Our *readiness* work plans past go-live."
+     },
+     {
+      "say": "Planning your go-live? Send us a WhatsApp.",
+      "cap": "Planning go-live? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

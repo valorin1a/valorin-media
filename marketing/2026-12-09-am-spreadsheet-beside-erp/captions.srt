@@ -1,0 +1,31 @@
+1
+00:00:00,060 --> 00:00:03,427
+The report people trust is still a spreadsheet.
+
+2
+00:00:03,547 --> 00:00:10,593
+20+ years in finance, including Oracle ERP reporting.
+
+3
+00:00:10,713 --> 00:00:14,703
+Ask why the spreadsheet exists.
+
+4
+00:00:14,823 --> 00:00:18,270
+A field the ERP never captures.
+
+5
+00:00:18,390 --> 00:00:21,249
+Master data nobody owns.
+
+6
+00:00:21,369 --> 00:00:23,912
+A report nobody set up.
+
+7
+00:00:24,032 --> 00:00:29,254
+Our ERP advisory, Oracle included, traces each one.
+
+8
+00:00:29,374 --> 00:00:32,983
+Reporting from sheets? Send us a WhatsApp.

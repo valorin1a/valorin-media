@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-08-am-myth-no-ct-return-under-375k",
+ "date": "2026-12-08",
+ "service": "Corporate tax",
+ "format": "myth/fact split + checklist",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "MYTH OR FACT · 8 DEC 2026",
+    "head": "Taxable income under AED 375,000: *no return?*",
+    "lines": [
+     {
+      "say": "Myth or fact? Taxable income under three hundred and seventy-five thousand dirhams means no corporate tax return.",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "kicker": "MYTH OR FACT",
+    "myth": "0% band means *no return.*",
+    "verdict": "MYTH",
+    "fact": "A taxable person *still files.*",
+    "src": "0% up to AED 375,000 of taxable income: Cabinet Decision No. 116 of 2022. Return: Federal Decree-Law No. 47 of 2022, Art. 53.",
+    "strikeAt": 0,
+    "factAt": 1,
+    "lines": [
+     {
+      "say": "Myth.",
+      "cap": "*Myth*."
+     },
+     {
+      "say": "The zero percent band sets the rate. A taxable person still files.",
+      "cap": "0% sets the rate. You *still file*."
+     },
+     {
+      "say": "Generally within nine months of the tax period ending, unless the F.T.A. directs another date.",
+      "cap": "Generally within *9 months*, unless the FTA directs another date."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "BEFORE YEAR-END",
+    "head": "Get *three* things ready:",
+    "items": [
+     {
+      "t": "Closed, reconciled books",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Profit to taxable income",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "A named filing owner",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Close and reconcile your books.",
+      "cap": "*Close* and reconcile the books."
+     },
+     {
+      "say": "Bridge accounting profit to taxable income.",
+      "cap": "Bridge profit to *taxable income*."
+     },
+     {
+      "say": "And name who files.",
+      "cap": "Name *who files*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "CORPORATE TAX ADVISORY",
+    "q": "Who is filing *yours?*",
+    "disc": "General information only, not legal or tax advice. Valorin is not a registered tax agent. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our corporate tax advisory helps you prepare.",
+      "cap": "Our *corporate tax* advisory helps you prepare."
+     },
+     {
+      "say": "Year-end coming? Send us a WhatsApp.",
+      "cap": "Year-end coming? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:03,947
+How long do you have to send a UAE e-invoice?
+
+2
+00:00:04,067 --> 00:00:09,416
+Issue and transmit within 14 Business Days.
+
+3
+00:00:09,536 --> 00:00:13,176
+From the date of the business transaction.
+
+4
+00:00:13,296 --> 00:00:16,317
+A slow approval eats that time.
+
+5
+00:00:16,437 --> 00:00:19,709
+Count days from delivery to invoice.
+
+6
+00:00:19,829 --> 00:00:22,171
+Find who is holding each one.
+
+7
+00:00:22,291 --> 00:00:24,968
+Test your credit notes too.
+
+8
+00:00:25,088 --> 00:00:27,930
+Our readiness work maps that path.
+
+9
+00:00:28,050 --> 00:00:31,014
+Slow approvals? Send us a WhatsApp.

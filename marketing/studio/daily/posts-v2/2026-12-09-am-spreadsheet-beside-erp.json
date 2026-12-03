@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-09-am-spreadsheet-beside-erp",
+ "date": "2026-12-09",
+ "service": "ERP / Oracle",
+ "format": "founder photo + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 9 DEC 2026",
+    "head": "The trusted report is still a *spreadsheet.*",
+    "lines": [
+     {
+      "say": "The report people trust is still a spreadsheet.",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "founder",
+    "mode": "photo",
+    "kicker": "OUR VIEW",
+    "stat": {
+     "at": 0
+    },
+    "bubble": {
+     "t": "Ask *why* the spreadsheet exists.",
+     "at": 1
+    },
+    "lines": [
+     {
+      "say": "Our founder's twenty-plus years in finance include hands-on Oracle E.R.P. reporting.",
+      "cap": "*20+ years* in finance, including Oracle ERP reporting."
+     },
+     {
+      "say": "Before banning the spreadsheet, we'd ask why it exists.",
+      "cap": "Ask *why* the spreadsheet exists."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "USUALLY ONE OF THREE",
+    "head": "Find the *gap:*",
+    "items": [
+     {
+      "t": "A field the ERP never captures",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Master data nobody owns",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "A report nobody configured",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "A field the E.R.P. never captures.",
+      "cap": "A field the ERP *never captures*."
+     },
+     {
+      "say": "Master data nobody owns.",
+      "cap": "*Master data* nobody owns."
+     },
+     {
+      "say": "Or a report nobody set up.",
+      "cap": "A report *nobody set up*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ERP ADVISORY",
+    "q": "Which sheet would you *miss?*",
+    "disc": "General information only, not legal or tax advice. Our view. Oracle is a trademark of its owner.",
+    "lines": [
+     {
+      "say": "Our E.R.P. advisory, Oracle included, traces each one.",
+      "cap": "Our *ERP* advisory, Oracle included, traces each one."
+     },
+     {
+      "say": "Still reporting from sheets? Send us a WhatsApp.",
+      "cap": "Reporting from sheets? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

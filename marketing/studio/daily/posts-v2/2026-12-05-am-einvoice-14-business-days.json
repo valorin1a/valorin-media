@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-05-am-einvoice-14-business-days",
+ "date": "2026-12-05",
+ "service": "E-invoicing readiness",
+ "format": "document zoom + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 5 DEC 2026",
+    "head": "How long to send an *e-invoice?*",
+    "lines": [
+     {
+      "say": "How long do you have to send a UAE e-invoice?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "viewH": 400,
+    "docs": [
+     {
+      "title": "IN SCOPE",
+      "sub": "Illustrative example, not a real company",
+      "rows": [
+       [
+        "Sale",
+        "Day 0"
+       ],
+       [
+        "Approval",
+        "Waiting"
+       ],
+       [
+        "Send by",
+        "14 Business Days"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 2,
+      "cls": "hit",
+      "note": "MD 243/2025, amended 2026",
+      "dy": 0
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 0,
+      "cls": "good",
+      "note": "The clock starts here",
+      "dy": 0
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 1,
+      "cls": "hit",
+      "note": "Days are lost here",
+      "dy": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "The general rule: issue and transmit it within fourteen business days.",
+      "cap": "Issue and transmit within *14 Business Days*."
+     },
+     {
+      "say": "Counted from the date of the business transaction.",
+      "cap": "From the date of the *business transaction*."
+     },
+     {
+      "say": "A slow approval eats into that time.",
+      "cap": "A slow *approval* eats that time."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "WHAT WE'D CHECK NOW",
+    "head": "Time *your* invoices:",
+    "items": [
+     {
+      "t": "Delivery to invoice, in days",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Who is holding each one",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Credit notes too",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Count the days from delivery to invoice.",
+      "cap": "Count days from *delivery* to invoice."
+     },
+     {
+      "say": "Find who is holding each one.",
+      "cap": "Find *who* is holding each one."
+     },
+     {
+      "say": "And test your credit notes too.",
+      "cap": "Test your *credit notes* too."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "What's *your* longest delay?",
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our readiness work maps that path.",
+      "cap": "Our *readiness* work maps that path."
+     },
+     {
+      "say": "Slow approvals? Send us a WhatsApp.",
+      "cap": "Slow approvals? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

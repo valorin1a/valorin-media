@@ -1,0 +1,39 @@
+1
+00:00:00,060 --> 00:00:04,345
+A supplier wants a letter of credit. What are you signing up to?
+
+2
+00:00:04,465 --> 00:00:06,335
+So the bank pays our supplier?
+
+3
+00:00:06,455 --> 00:00:11,192
+Yes, if the documents match the terms. Then you repay the bank.
+
+4
+00:00:11,312 --> 00:00:13,324
+Even if the goods disappoint?
+
+5
+00:00:13,444 --> 00:00:17,343
+Usually, yes. The bank checks documents, not goods.
+
+6
+00:00:17,463 --> 00:00:21,409
+Documents the supplier can really provide.
+
+7
+00:00:21,529 --> 00:00:25,038
+Match shipment and expiry dates.
+
+8
+00:00:25,158 --> 00:00:28,457
+Check fees and your facility limit.
+
+9
+00:00:28,577 --> 00:00:31,706
+Our banking advisory helps you prepare.
+
+10
+00:00:31,826 --> 00:00:34,893
+Opening one soon? Send us a WhatsApp.

@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-04-am-letter-of-credit",
+ "date": "2026-12-04",
+ "service": "Banking & financing",
+ "format": "two-voice dialogue + checklist",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "voices": {
+   "n": "bm_george@0.85",
+   "o": "bf_emma@0.9"
+  },
+  "cast": {
+   "owner": {
+    "fig": "owner",
+    "name": "BUSINESS OWNER",
+    "voice": "o"
+   },
+   "lead": {
+    "fig": "adviser",
+    "name": "FINANCE LEAD",
+    "voice": "n"
+   }
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 4 DEC 2026",
+    "head": "A letter of credit: what are you *signing?*",
+    "lines": [
+     {
+      "say": "A supplier wants a letter of credit. What are you signing up to?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "lines": [
+     {
+      "say": "So the bank pays our supplier?",
+      "who": "owner",
+      "bubble": "So the *bank* pays our supplier?"
+     },
+     {
+      "say": "Yes, if the documents match the terms. Then you repay the bank.",
+      "who": "lead",
+      "bubble": "Yes, if the documents *match the terms*. Then you repay the bank."
+     },
+     {
+      "say": "Even if the goods disappoint?",
+      "who": "owner",
+      "bubble": "Even if the *goods* disappoint?"
+     },
+     {
+      "say": "Usually, yes. The bank checks documents, not goods.",
+      "who": "lead",
+      "bubble": "Usually, yes. The bank checks *documents*, not goods."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "IN OUR VIEW, BEFORE YOU APPLY",
+    "head": "Check *three* things:",
+    "items": [
+     {
+      "t": "Documents you can really get",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Shipment and expiry dates",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Fees and facility limit",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Ask for documents your supplier can really provide.",
+      "cap": "Documents the supplier can *really* provide."
+     },
+     {
+      "say": "Match shipment and expiry dates to the order.",
+      "cap": "Match *shipment* and *expiry* dates."
+     },
+     {
+      "say": "And check the fees and your facility limit.",
+      "cap": "Check *fees* and your facility limit."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "BANKING & FINANCING ADVISORY",
+    "q": "Do your *terms* match the order?",
+    "disc": "General information only, not legal or tax advice. Our view; terms differ by bank. Valorin does not arrange or guarantee financing.",
+    "lines": [
+     {
+      "say": "Our banking advisory helps you prepare.",
+      "cap": "Our *banking* advisory helps you prepare."
+     },
+     {
+      "say": "Opening one soon? Send us a WhatsApp.",
+      "cap": "Opening one soon? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

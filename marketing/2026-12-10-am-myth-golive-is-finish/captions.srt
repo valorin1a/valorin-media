@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:04,513
+Your e-invoicing is live. Is the project really finished?
+
+2
+00:00:04,633 --> 00:00:06,783
+In our view: myth.
+
+3
+00:00:06,903 --> 00:00:10,066
+Go-live starts daily ownership.
+
+4
+00:00:10,186 --> 00:00:17,654
+In scope, under AED 50m: live by 1 Jul 2027.
+
+5
+00:00:17,774 --> 00:00:21,421
+Check rejections daily.
+
+6
+00:00:21,541 --> 00:00:24,813
+Fix customer data at source.
+
+7
+00:00:24,933 --> 00:00:29,419
+Match to the ledger monthly.
+
+8
+00:00:29,539 --> 00:00:32,649
+Our readiness work plans past go-live.
+
+9
+00:00:32,769 --> 00:00:35,988
+Planning go-live? Send us a WhatsApp.
