@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-04-cfo-week-issue-3",
+ "date": "2026-12-04",
+ "series": "The CFO Week (Friday bulletin, issue 3, traffic light theme)",
+ "service": "Tax, e-invoicing, banking, accounting",
+ "format": "four-part bulletin",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "report",
+  "scenes": [
+   {"type":"hook","kicker":"THE CFO WEEK · ISSUE 3 · 4 DEC 2026","head":"A 31 March year-end? *31 December* is close",
+    "lines":[{"say":"Year end on the thirty-first of March? Your next date is close.","cap":"Year-end *31 March*? Your next date is *close*."}]},
+   {"type":"hook","kicker":"LAST WEEK · 27 NOV – 3 DEC","head":"Two dates *behind us*",
+    "sub":"30 Nov: nine months from a 28 Feb 2026 period end (our calculation; Federal Decree-Law No. 47 of 2022, Arts. 48 and 53, unless the FTA sets another date). 2–3 Dec: National Day holiday (u.ae).","subAt":0,
+    "lines":[{"say":"Last week: nine months ran out for February year ends, then came the National Day holiday.","cap":"Last week: *30 Nov*, then the *holiday*."}]},
+   {"type":"hook","kicker":"DO · GREEN","head":"Close the March *figures now*",
+    "sub":"Periods ended 31 Mar 2026: nine months points to 31 Dec 2026 for return and payment, unless the FTA sets another date. In-scope businesses with revenue of AED 50m or more: e-invoicing go-live 1 Jan 2027 (Ministerial Decision No. 244 of 2025, as amended). Valorin is not an ASP.","subAt":0,
+    "lines":[{"say":"Do: close those March figures. Corporate tax points to the thirty-first of December.","cap":"Corporate tax points to *31 Dec*."},
+             {"say":"In scope, with revenue of fifty million dirhams or more? Test your e-invoices before January.","cap":"In scope, revenue *AED 50m+*? *Test* before January."}]},
+   {"type":"hook","kicker":"AVOID · RED","head":"Don't pay *on the last day*",
+    "sub":"The FTA has cautioned that bank transfers may take time (press release, 24 Sep 2025). General practice, not investment advice or a rate forecast.","subAt":0,
+    "lines":[{"say":"Avoid paying on the last day. Transfers can take time.","cap":"Avoid paying on the *last day*."},
+             {"say":"And don't budget next year on a single interest rate.","cap":"Don't budget on *one* rate."}]},
+   {"type":"hook","kicker":"PLAN · AMBER","head":"Dates to *plan around*",
+    "sub":"8–9 Dec: US Federal Reserve meeting (federalreserve.gov) · 15 Dec: Excise returns, final filing deadline (FTA) · 31 Dec: corporate tax, periods ended 31 Mar 2026 · 1 Jan 2027: e-invoicing go-live, in-scope AED 50m or more","subAt":0,
+    "lines":[{"say":"Plan ahead: the Fed meets on the eighth and ninth. Excise returns are due on the fifteenth.","cap":"*Fed* meets *8–9 Dec*. *Excise* due *15 Dec*."}]},
+   {"type":"end","h":"THE CFO WEEK","q":"Which one is *yours?*",
+    "disc":"General information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP. Scheduled dates only, no forecasts.",
+    "lines":[{"say":"Which one is yours? Send us a WhatsApp, and we'll tell you what we'd do first.","cap":"Which one is *yours*? Send us a *WhatsApp*."}]}
+  ]
+ }
+}
