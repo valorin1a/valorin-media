@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-15-einv-buyer-not-live",
+ "date": "2026-12-15",
+ "series": "E-Invoicing Brief (weekly service post)",
+ "service": "E-invoicing",
+ "format": "myth vs fact split + checklist",
+ "video": {
+  "hookBg": "white",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "E-INVOICING BRIEF · 15 DEC 2026",
+    "head": "PDF invoices: *finished?*",
+    "sub": "UAE Ministry of Finance Electronic Invoicing Guidelines V2.1, 25 Nov 2026, s.10.2.2.",
+    "subAt": 1,
+    "lines": [
+     {
+      "say": "Going live with e-invoicing in January? Don't switch off your P.D.F. invoice yet.",
+      "cap": "Don't switch off the *PDF* yet."
+     },
+     {
+      "say": "Some of your customers may still need it.",
+      "cap": "Some customers may *still need it*."
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "kicker": "THE RULE",
+    "myth": "From go-live, the PDF *stops* for every customer.",
+    "verdict": "MYTH",
+    "fact": "Buyer not live yet? Send *both*.",
+    "src": "Guidelines V2.1, s.10.2.2.",
+    "strikeAt": 0,
+    "factAt": 1,
+    "lines": [
+     {
+      "say": "It is tempting to think the electronic invoice replaces everything at once.",
+      "cap": "Does the e-invoice replace *everything*?"
+     },
+     {
+      "say": "But if the buyer has not implemented yet, you send a regular tax invoice as well.",
+      "cap": "Buyer not live: send a *regular tax invoice* too."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "BEFORE THE FIRST RUN",
+    "head": "Sort the customer list",
+    "items": [
+     {
+      "t": "Who has implemented",
+      "at": 0,
+      "dt": 0.3,
+      "keep": true
+     },
+     {
+      "t": "Participant Identifiers",
+      "at": 1,
+      "dt": 0,
+      "keep": true
+     },
+     {
+      "t": "Not live, no ID: 0235:9900000098",
+      "at": 2,
+      "dt": 0,
+      "keep": true
+     },
+     {
+      "t": "Test both outputs",
+      "at": 3,
+      "dt": 0,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Record which customers have implemented.",
+      "cap": "Who has *implemented*?"
+     },
+     {
+      "say": "Collect their participant identifiers.",
+      "cap": "Collect *identifiers*."
+     },
+     {
+      "say": "Not live and no identifier? The guidelines give a set endpoint.",
+      "cap": "Not live, no ID: use the *set endpoint*."
+     },
+     {
+      "say": "Then test both outputs before January.",
+      "cap": "Test *both outputs*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Who needs *both?*",
+    "disc": "Source for the date: Ministerial Decision No. 244 of 2025, as amended. General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "For in-scope businesses with fifty million dirhams or more in revenue, the date is the first of January.",
+      "cap": "AED 50m+, in scope: *1 January 2027*."
+     },
+     {
+      "say": "Not sure who needs both? Send us a WhatsApp, and we'll go through your list with you.",
+      "cap": "Not sure? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ }
+}

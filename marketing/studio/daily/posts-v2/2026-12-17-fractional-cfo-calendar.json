@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-17-fractional-cfo-calendar",
+ "date": "2026-12-17",
+ "series": "Fractional CFO (weekly service post)",
+ "service": "Fractional CFO",
+ "format": "calendar document",
+ "video": {
+  "hookBg": "sand",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FRACTIONAL CFO · 17 DEC 2026",
+    "head": "Calendar before *fee*",
+    "lines": [
+     {
+      "say": "Hiring a fractional C.F.O.? Agree the calendar before the fee.",
+      "cap": "Agree the *calendar* before the fee."
+     },
+     {
+      "say": "A day rate doesn't tell you what arrives, or when.",
+      "cap": "What arrives, and *when?*"
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "kicker": "ILLUSTRATIVE CALENDAR",
+    "head": "Four *dates*",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "FINANCE CALENDAR",
+      "sub": "Illustrative · not a real company",
+      "rows": [
+       [
+        "Month close",
+        "Agreed day"
+       ],
+       [
+        "Board pack",
+        "Agreed day"
+       ],
+       [
+        "Cash plan",
+        "Update day"
+       ],
+       [
+        "Filings",
+        "Due dates"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good"
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "good"
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 2,
+      "cls": "good"
+     },
+     {
+      "at": 3,
+      "doc": 0,
+      "row": 3,
+      "cls": "good"
+     }
+    ],
+    "src": "Illustrative calendar, not a real company.",
+    "lines": [
+     {
+      "say": "Write down the day the month closes.",
+      "cap": "The day the *month closes*."
+     },
+     {
+      "say": "The day the board pack goes out.",
+      "cap": "The day the *board pack* goes out."
+     },
+     {
+      "say": "The day the cash forecast is updated.",
+      "cap": "The *cash forecast* update."
+     },
+     {
+      "say": "And every filing deadline.",
+      "cap": "And every *filing deadline*."
+     }
+    ]
+   },
+   {
+    "type": "hook",
+    "kicker": "ONE DATE SET BY LAW",
+    "head": "*30 Sep 2027*",
+    "sub": "Nine months from a tax period ending 31 Dec 2026 points to this date for the corporate tax return and payment, unless the FTA sets another date · Federal Decree-Law No. 47 of 2022, Arts. 48 and 53.",
+    "subAt": 0,
+    "lines": [
+     {
+      "say": "For a year ending in December twenty twenty-six, nine months points to the thirtieth of September, twenty twenty-seven, unless the F.T.A. sets another date.",
+      "cap": "31 Dec 2026 year-end: *30 Sep 2027*, unless the FTA sets another date."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "FRACTIONAL CFO",
+    "q": "Which date is *missing?*",
+    "disc": "General information only, not legal or tax advice. Valorin is not a registered tax agent. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Illustrative calendar, not a real company.",
+    "lines": [
+     {
+      "say": "Want this on one page for your business? Send us a WhatsApp, and we'll draft the calendar with you.",
+      "cap": "One page for your business? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ }
+}

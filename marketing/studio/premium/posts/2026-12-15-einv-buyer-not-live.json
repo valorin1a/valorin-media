@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-15-einv-buyer-not-live",
+ "date": "2026-12-15",
+ "series": "E-Invoicing Brief",
+ "target_question": "Do you still send PDF invoices to buyers not yet on e-invoicing?",
+ "keyword": "uae e-invoicing; e-invoicing uae phase 1",
+ "link_page": "/services/e-invoicing-uae",
+ "utm_campaign": "einv-phase1",
+ "card": {
+  "kicker": "E-INVOICING BRIEF · 15 DEC 2026",
+  "head": "Buyer not live yet? Send the PDF too.",
+  "sub": "A regular tax invoice goes alongside the electronic one.",
+  "figure": {
+   "n": "1",
+   "unit": "JAN 2027",
+   "label": "E‑invoicing implementation date for in‑scope businesses with revenue of AED 50m or more. <b>Check your customer list now.</b>"
+  },
+  "tiles": [
+   {
+    "k": "IN-SCOPE SALE",
+    "t": "E-invoice",
+    "l": "Sent through your ASP"
+   },
+   {
+    "k": "BUYER NOT LIVE",
+    "t": "PDF too",
+    "l": "A regular tax invoice"
+   },
+   {
+    "k": "NOT LIVE, NO ID",
+    "t": "Endpoint",
+    "l": "0235:9900000098"
+   }
+  ],
+  "cta": {
+   "h": "E-INVOICING READINESS",
+   "d": "Sort the customer list first",
+   "go": "WhatsApp 058-2754282"
+  },
+  "source": "Sources: UAE Ministry of Finance Electronic Invoicing Guidelines V2.1, 25 Nov 2026, s.10.2.2; Ministerial Decision No. 244 of 2025, Art. 5(1)(a), as amended. Valorin is not an ASP. General information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF."
+ },
+ "alt": "Card: where a buyer has not yet implemented e-invoicing, the supplier sends a regular tax invoice such as a PDF as well as the electronic one; if that buyer has no Participant Identifier, the endpoint is 0235:9900000098. In-scope businesses with revenue of AED 50m or more implement from 1 January 2027.",
+ "captions": {
+  "linkedin": "Your PDF invoice may not retire on 1 January.\n\nUnder the UAE Ministry of Finance guidelines (V2.1, 25 November 2026, s.10.2.2), when a buyer has not yet implemented e-invoicing, you send a regular tax invoice, such as a PDF, as well as the electronic one. If that buyer has no Participant Identifier, the e-invoice carries the endpoint 0235:9900000098.\n\nIn-scope businesses with revenue of AED 50m or more implement from 1 January 2027 (Ministerial Decision No. 244 of 2025, as amended). That is under three weeks away. Our founder has more than 25 years in finance across manufacturing and trading, and in our view the place to start is the customer list: record who has implemented, who has an identifier and who still needs the PDF.\n\nDoes your billing system know which customer is which?\n\nTalk to us and we'll go through your customer list with you: WhatsApp 058-2754282 (https://wa.me/971582754282?text=Hi%20Valorin%2C%20we%20go%20live%20with%20e-invoicing%20and%20our%20ERP%20is%3A) · advisory@valorin.ae\nhttps://www.valorin.ae/services/e-invoicing-uae?utm_source=linkedin&utm_medium=social&utm_campaign=einv-phase1\n\nFinance with Integrity. Growth with Insight.\nValorin · Finance | Tax | Advisory\nDubai, UAE · www.valorin.ae · advisory@valorin.ae · WhatsApp 058-2754282\nValorin is not an ASP. We help you implement e-invoicing through gap assessment, ERP integration and testing.\nGeneral information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.\n\n#UAEEInvoicing #EInvoicingUAE #ERP #CFO",
+  "facebook": "Going live with UAE e-invoicing in January? Some customers may still need a PDF.\n\nWhere a buyer has not yet implemented e-invoicing, the UAE Ministry of Finance guidelines (V2.1, 25 November 2026, s.10.2.2) call for a regular tax invoice as well as the electronic one. In-scope businesses with revenue of AED 50m or more implement from 1 January 2027 (Ministerial Decision No. 244 of 2025, as amended).\n\nWe'd mark each customer in the billing system before the first January run.\n\nHow many of your customers will need both?\n\nTalk to us and we'll go through your customer list with you: WhatsApp 058-2754282 (https://wa.me/971582754282?text=Hi%20Valorin%2C%20we%20go%20live%20with%20e-invoicing%20and%20our%20ERP%20is%3A) · advisory@valorin.ae\nhttps://www.valorin.ae/services/e-invoicing-uae?utm_source=facebook&utm_medium=social&utm_campaign=einv-phase1\nFinance with Integrity. Growth with Insight.\nValorin · Finance | Tax | Advisory\nDubai, UAE · www.valorin.ae · advisory@valorin.ae · WhatsApp 058-2754282\nValorin is not an ASP. We help you implement e-invoicing through gap assessment, ERP integration and testing.\nGeneral information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.\n#UAEEInvoicing #MoFUAE",
+  "instagram": "UAE e-invoicing checklist for customers who aren't live yet. Save it.\n\nIn scope with revenue of AED 50m or more? You implement from 1 January 2027 (Ministerial Decision No. 244 of 2025, as amended).\n\n1. Record which buyers have implemented\n2. Collect their Participant Identifiers\n3. Not implemented: send a regular tax invoice (e.g. PDF) too\n4. Not implemented and no identifier: use endpoint 0235:9900000098\n\nSource: UAE Ministry of Finance guidelines V2.1, 25 November 2026, s.10.2.2.\n\nTalk to us and we'll go through your customer list with you: link in bio\nDubai, UAE · www.valorin.ae · advisory@valorin.ae · WhatsApp 058-2754282\nValorin · Finance | Tax | Advisory\nFinance with Integrity. Growth with Insight.\nValorin is not an ASP. We help you implement e-invoicing through gap assessment, ERP integration and testing.\nGeneral information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.\n#UAEEInvoicing #EInvoicingUAE #ERP #DubaiBusiness #CFO #MoFUAE",
+  "tiktok": "Don't switch off your PDF invoice at e-invoicing go-live. Buyers that haven't implemented yet still need a regular tax invoice, such as a PDF, as well as the e-invoice (UAE Ministry of Finance guidelines V2.1, 25 November 2026). In scope, AED 50m+ revenue: implement from 1 January 2027 (Ministerial Decision No. 244 of 2025, as amended).\n\nWhatsApp us to go through your customer list: 058-2754282 · link in bio\nFinance with Integrity. Growth with Insight.\nValorin · Finance | Tax | Advisory\nDubai, UAE · www.valorin.ae · advisory@valorin.ae · WhatsApp 058-2754282\nValorin is not an ASP. We help you implement e-invoicing through gap assessment, ERP integration and testing.\nGeneral information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.\n#UAEEInvoicing #EInvoicingUAE #ERP #DubaiBusiness #MoFUAE",
+  "tiktok_title": "Do you still send PDF invoices after UAE e-invoicing go-live?",
+  "youtube": "PDF invoices don't stop for every buyer. Where yours has not yet implemented e-invoicing, a regular tax invoice, such as a PDF, is required as well as the electronic tax invoice (UAE Ministry of Finance guidelines V2.1, 25 November 2026, s.10.2.2). Where that buyer has no Participant Identifier, the e-invoice carries endpoint 0235:9900000098. In-scope businesses with revenue of AED 50m or more implement from 1 January 2027 (Ministerial Decision No. 244 of 2025, as amended).\n\nhttps://www.valorin.ae/services/e-invoicing-uae?utm_source=youtube&utm_medium=social&utm_campaign=einv-phase1\n\nFinance with Integrity. Growth with Insight.\nValorin · Finance | Tax | Advisory\nDubai, UAE · www.valorin.ae · advisory@valorin.ae · WhatsApp 058-2754282\nValorin is not an ASP. We help you implement e-invoicing through gap assessment, ERP integration and testing.\nGeneral information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.\nVoiceover: synthetic voice (Kokoro-82M TTS, Apache 2.0). Music: original.\n#Shorts #UAEEInvoicing #MoFUAE",
+  "youtube_title": "Do you still need PDF invoices with UAE e-invoicing?",
+  "pinterest": "UAE e-invoicing rule for buyers not yet live: send a regular tax invoice such as a PDF as well as the electronic tax invoice (UAE Ministry of Finance guidelines V2.1, 25 November 2026, s.10.2.2). A checklist for in-scope businesses preparing to implement from 1 January 2027 (Ministerial Decision No. 244 of 2025, as amended).\n\nFinance with Integrity. Growth with Insight.\nValorin · Finance | Tax | Advisory\nDubai, UAE · www.valorin.ae · advisory@valorin.ae · WhatsApp 058-2754282\nValorin is not an ASP. We help you implement e-invoicing through gap assessment, ERP integration and testing.\nGeneral information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+  "pinterest_title": "UAE e-invoicing: invoicing customers who are not live yet",
+  "pinterest_link": "https://www.valorin.ae/services/e-invoicing-uae?utm_source=pinterest&utm_medium=social&utm_campaign=einv-phase1",
+  "gbp": "E-invoicing help in Dubai for businesses going live in January 2027. Where a buyer has not yet implemented e-invoicing, you send a regular tax invoice as well as the electronic one (UAE Ministry of Finance guidelines V2.1, 25 November 2026, s.10.2.2). We help you sort the customer list and test your ERP output.\nFinance with Integrity. Growth with Insight.\nValorin is not an ASP. We help you implement e-invoicing through gap assessment, ERP integration and testing.\nGeneral information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.\nUse the Call or Website button on this profile to talk to us.",
+  "x": "UAE e-invoicing: buyer not live? Send a regular tax invoice (e.g. PDF) too (MoF Guidelines V2.1, 25 Nov 2026, s.10.2.2). In scope, AED 50m+: from 1 Jan 2027 (MD 244/2025). General information only, not legal or tax advice. Valorin: not an ASP or FTA/MoF affiliate. #UAEEInvoicing"
+ }
+}
