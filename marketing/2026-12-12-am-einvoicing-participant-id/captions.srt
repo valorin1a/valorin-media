@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:03,404
+Do you know your own e-invoicing I.D.?
+
+2
+00:00:03,524 --> 00:00:08,298
+0235, then your 10-digit TIN.
+
+3
+00:00:08,418 --> 00:00:13,497
+TIN: first 10 digits of your TRN.
+
+4
+00:00:13,617 --> 00:00:18,725
+Tax Group: each member uses its own.
+
+5
+00:00:18,845 --> 00:00:21,903
+Write down each entity's ID.
+
+6
+00:00:22,023 --> 00:00:28,742
+In scope, unregistered? Get a TIN from the FTA.
+
+7
+00:00:28,862 --> 00:00:32,681
+Collect customers' IDs.
+
+8
+00:00:32,801 --> 00:00:35,591
+Our readiness work checks this early.
+
+9
+00:00:35,711 --> 00:00:38,978
+Unsure about yours? Send us a WhatsApp.

@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-12-am-einvoicing-participant-id",
+ "date": "2026-12-12",
+ "service": "E-invoicing readiness",
+ "format": "document zoom + checklist",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 12 DEC 2026",
+    "head": "Your e-invoicing *ID?*",
+    "lines": [
+     {
+      "say": "Do you know your own e-invoicing I.D.?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "PARTICIPANT ID",
+      "sub": "MoF E-Invoicing Guidelines V2.1, 25 Nov 2026",
+      "rows": [
+       [
+        "Starts with",
+        "0235"
+       ],
+       [
+        "Then your TIN",
+        "10 digits"
+       ],
+       [
+        "TIN =",
+        "First 10 of your TRN"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good",
+      "dy": 0
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 2,
+      "cls": "good",
+      "dy": 0
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 1,
+      "cls": "hit",
+      "note": "Own TIN, per member",
+      "dy": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "It's zero two three five, then your ten digit T.I.N.",
+      "cap": "*0235*, then your 10-digit TIN."
+     },
+     {
+      "say": "That's the first ten digits of your own tax registration number.",
+      "cap": "TIN: first *10 digits* of your TRN."
+     },
+     {
+      "say": "In a Tax Group, each member uses its own, not the representative's.",
+      "cap": "Tax Group: each member uses *its own*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "WHAT WE'D CONFIRM",
+    "head": "For *every* entity:",
+    "items": [
+     {
+      "t": "Its ID is written down",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "In scope, unregistered? Get a TIN",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Customer IDs collected",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Write down each entity's I.D.",
+      "cap": "Write down *each entity's* ID."
+     },
+     {
+      "say": "In scope but not registered for any tax? You'd need a T.I.N. from the F.T.A.",
+      "cap": "In scope, unregistered? Get a *TIN* from the FTA."
+     },
+     {
+      "say": "And start collecting your customers' I.D.s.",
+      "cap": "Collect *customers'* IDs."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Is *every* entity's ID confirmed?",
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our readiness work checks this early.",
+      "cap": "Our *readiness* work checks this early."
+     },
+     {
+      "say": "Unsure about yours? Send us a WhatsApp.",
+      "cap": "Unsure about yours? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

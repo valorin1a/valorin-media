@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-14-am-myth-not-vat-registered",
+ "date": "2026-12-14",
+ "service": "E-invoicing readiness",
+ "format": "myth/fact split + checklist",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "MYTH OR FACT · 14 DEC 2026",
+    "head": "No VAT number, no *e-invoicing?*",
+    "lines": [
+     {
+      "say": "Not registered for V.A.T., so e-invoicing isn't your problem?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "kicker": "THE GUIDELINES",
+    "myth": "No VAT registration, so *no e-invoicing.*",
+    "verdict": "MYTH",
+    "fact": "Scope doesn't turn on *VAT registration.*",
+    "src": "MoF Guidelines V2.1 (25 Nov 2026), s.6.1; MD 244 of 2025, Art. 5. Exclusions apply.",
+    "strikeAt": 0,
+    "factAt": 1,
+    "lines": [
+     {
+      "say": "That's a myth.",
+      "cap": "That's a *myth*."
+     },
+     {
+      "say": "The guidelines bring business transactions in the U.A.E. into scope, whatever your V.A.T. status.",
+      "cap": "In scope *whatever your VAT status*."
+     },
+     {
+      "say": "Some transactions are excluded, and consumer sales are outside for now.",
+      "cap": "*Exclusions* apply; consumer sales are outside for now."
+     },
+     {
+      "say": "In scope, with revenue under fifty million dirhams? Appoint an accredited provider by the thirty first of March, twenty twenty seven.",
+      "cap": "In scope, revenue under AED 50m: ASP by *31 Mar 2027*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "CHECK THIS MONTH",
+    "head": "Settle *three* points:",
+    "items": [
+     {
+      "t": "Who you invoice",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Any exclusion that applies",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Who owns the work",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "List who you invoice.",
+      "cap": "List *who you invoice*."
+     },
+     {
+      "say": "Check whether an exclusion applies.",
+      "cap": "Check for an *exclusion*."
+     },
+     {
+      "say": "Then name an owner.",
+      "cap": "Name an *owner*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Are you *in scope?*",
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our readiness work starts with scope.",
+      "cap": "Our *readiness* work starts with scope."
+     },
+     {
+      "say": "Not sure? Send us a WhatsApp.",
+      "cap": "Not sure? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

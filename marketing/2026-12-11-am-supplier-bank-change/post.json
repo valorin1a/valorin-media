@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-11-am-supplier-bank-change",
+ "date": "2026-12-11",
+ "service": "Audit & risk",
+ "format": "two-voice dialogue + checklist",
+ "video": {
+  "hookBg": "navy",
+  "frame": "light",
+  "voices": {
+   "n": "bm_george@0.85",
+   "o": "bf_emma@0.9"
+  },
+  "cast": {
+   "owner": {
+    "fig": "owner",
+    "name": "BUSINESS OWNER",
+    "voice": "o"
+   },
+   "lead": {
+    "fig": "adviser",
+    "name": "FINANCE LEAD",
+    "voice": "n"
+   }
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 11 DEC 2026",
+    "head": "New bank details by *email?*",
+    "lines": [
+     {
+      "say": "A supplier emails new bank details. Who checks before you pay?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "lines": [
+     {
+      "say": "It came on their letterhead.",
+      "who": "owner",
+      "bubble": "It came on their *letterhead*."
+     },
+     {
+      "say": "Letterheads can be copied. Call a number you already hold.",
+      "who": "lead",
+      "bubble": "Letterheads can be copied. Call a number *you already hold*."
+     },
+     {
+      "say": "Not the number in the email?",
+      "who": "owner",
+      "bubble": "Not the number *in the email?*"
+     },
+     {
+      "say": "Never that one.",
+      "who": "lead",
+      "bubble": "*Never* that one."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "IN OUR VIEW",
+    "head": "Before the *next* run:",
+    "items": [
+     {
+      "t": "Call back on a number on file",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "A second person approves",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Review every change",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Note who confirmed it.",
+      "cap": "*Note* who confirmed it."
+     },
+     {
+      "say": "Have a second person approve the change.",
+      "cap": "A *second person* approves."
+     },
+     {
+      "say": "And review every change before each payment run.",
+      "cap": "Review changes before *each payment run*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "AUDIT & RISK ADVISORY",
+    "q": "Who can change a *payee?*",
+    "disc": "General information only, not legal or tax advice. Our view. Illustrative conversation, not a real client.",
+    "lines": [
+     {
+      "say": "Our audit and risk advisory reviews that control.",
+      "cap": "Our *audit & risk* advisory reviews that control."
+     },
+     {
+      "say": "Want a second look at yours? Send us a WhatsApp.",
+      "cap": "Want a second look? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

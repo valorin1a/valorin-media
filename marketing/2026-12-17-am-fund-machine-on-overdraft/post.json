@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-17-am-fund-machine-on-overdraft",
+ "date": "2026-12-17",
+ "service": "Banking & financing",
+ "format": "whiteboard chart + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 17 DEC 2026",
+    "head": "A machine on your *overdraft?*",
+    "lines": [
+     {
+      "say": "Buying a machine on your overdraft? Check the clock first.",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "draw",
+    "kind": "bars",
+    "style": "board",
+    "kicker": "ILLUSTRATIVE EXAMPLE · MONTHS",
+    "head": "Two clocks",
+    "h": 320,
+    "data": [
+     {
+      "label": "Facility review",
+      "v": 12,
+      "d": "12",
+      "color": "red"
+     },
+     {
+      "label": "Payback",
+      "v": 48,
+      "d": "48",
+      "color": "teal"
+     }
+    ],
+    "drawAt": 0,
+    "after": {
+     "t": "The gap: *36 months*",
+     "at": 2,
+     "dt": 0.4
+    },
+    "src": "Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Say the overdraft is reviewed every twelve months.",
+      "cap": "Overdraft reviewed every *12 months*."
+     },
+     {
+      "say": "But the machine takes four years to pay for itself.",
+      "cap": "Machine pays back over *48 months*."
+     },
+     {
+      "say": "That's three years of renewals you're relying on.",
+      "cap": "*36 months* resting on renewals."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Match money to *use:*",
+    "items": [
+     {
+      "t": "Long-life asset, term funding",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Overdraft for working capital",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Forecast repayments before you sign",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Fund long-life assets over a longer term.",
+      "cap": "Long-life assets: *longer term*."
+     },
+     {
+      "say": "Keep the overdraft for stock and receivables.",
+      "cap": "Overdraft for *stock and receivables*."
+     },
+     {
+      "say": "And forecast the repayments before you sign.",
+      "cap": "*Forecast* the repayments first."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "BANKING & FINANCING",
+    "q": "What is *funding* your assets?",
+    "disc": "General information only, not legal or tax advice. Our view. Illustrative, not a real company. Valorin does not arrange, broker or guarantee financing.",
+    "lines": [
+     {
+      "say": "Our banking and financing advisory helps you plan it.",
+      "cap": "Our *banking & financing* advisory helps you plan it."
+     },
+     {
+      "say": "Planning a purchase? Send us a WhatsApp.",
+      "cap": "Planning a purchase? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

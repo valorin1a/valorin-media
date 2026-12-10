@@ -1,0 +1,39 @@
+1
+00:00:00,060 --> 00:00:04,895
+Your terms say thirty days. How long do customers really take?
+
+2
+00:00:05,015 --> 00:00:07,418
+Debtor days answers that.
+
+3
+00:00:07,538 --> 00:00:14,704
+Owed AED 1.8m on AED 12m yearly credit sales.
+
+4
+00:00:14,824 --> 00:00:21,101
+1.8 ÷ 12 × 365 = about 55 days.
+
+5
+00:00:21,221 --> 00:00:26,734
+25 extra days: about AED 0.8m.
+
+6
+00:00:26,854 --> 00:00:28,682
+Work it out monthly.
+
+7
+00:00:28,802 --> 00:00:30,709
+Split it by customer.
+
+8
+00:00:30,829 --> 00:00:33,175
+Chase the biggest gaps first.
+
+9
+00:00:33,295 --> 00:00:37,960
+Our MIS advisory puts it in your monthly pack.
+
+10
+00:00:38,080 --> 00:00:40,739
+Want your number? Send us a WhatsApp.

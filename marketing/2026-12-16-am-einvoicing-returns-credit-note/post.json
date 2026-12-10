@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-16-am-einvoicing-returns-credit-note",
+ "date": "2026-12-16",
+ "service": "E-invoicing readiness",
+ "format": "founder photo + checklist",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 16 DEC 2026",
+    "head": "Goods *returned.* What e-invoice?",
+    "lines": [
+     {
+      "say": "A customer returns goods after your e-invoicing go-live. What do you send?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "founder",
+    "mode": "photo",
+    "kicker": "MOF GUIDELINES V2.1, S.10.2.2",
+    "bubble": {
+     "t": "Test the *return,* not only the sale.",
+     "at": 2
+    },
+    "lines": [
+     {
+      "say": "When the tax due goes down, the guidelines call for an electronic tax credit note.",
+      "cap": "Tax due down: an electronic *credit note*."
+     },
+     {
+      "say": "It can cover just part of the invoice.",
+      "cap": "It can cover *part* of the invoice."
+     },
+     {
+      "say": "So test a partial return before go-live, not only a sale.",
+      "cap": "Test a *partial return*, not only a sale."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Agree *before* go-live:",
+    "items": [
+     {
+      "t": "Who approves a credit note",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "The link to the original invoice",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "A reason for each one",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Decide who approves them.",
+      "cap": "Who *approves* them?"
+     },
+     {
+      "say": "Trace each one to its original invoice.",
+      "cap": "Trace it to the *original invoice*."
+     },
+     {
+      "say": "And record why.",
+      "cap": "Record *why*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Have you tested a *return?*",
+    "disc": "General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our readiness work walks through those cases.",
+      "cap": "Our *readiness* work walks through those cases."
+     },
+     {
+      "say": "Do your customers often send goods back? Send us a WhatsApp.",
+      "cap": "Goods often sent back? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

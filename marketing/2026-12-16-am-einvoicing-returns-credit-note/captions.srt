@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:05,899
+A customer returns goods after your e-invoicing go-live. What do you send?
+
+2
+00:00:06,019 --> 00:00:11,853
+Tax due down: an electronic credit note.
+
+3
+00:00:11,973 --> 00:00:14,824
+It can cover part of the invoice.
+
+4
+00:00:14,944 --> 00:00:19,659
+Test a partial return, not only a sale.
+
+5
+00:00:19,779 --> 00:00:21,940
+Who approves them?
+
+6
+00:00:22,060 --> 00:00:25,406
+Trace it to the original invoice.
+
+7
+00:00:25,526 --> 00:00:27,063
+Record why.
+
+8
+00:00:27,183 --> 00:00:30,502
+Our readiness work walks through those cases.
+
+9
+00:00:30,622 --> 00:00:35,141
+Goods often sent back? Send us a WhatsApp.

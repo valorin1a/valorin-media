@@ -1,0 +1,39 @@
+1
+00:00:00,060 --> 00:00:05,100
+Not registered for V.A.T., so e-invoicing isn't your problem?
+
+2
+00:00:05,220 --> 00:00:06,426
+That's a myth.
+
+3
+00:00:06,546 --> 00:00:14,479
+In scope whatever your VAT status.
+
+4
+00:00:14,599 --> 00:00:20,378
+Exclusions apply; consumer sales are outside for now.
+
+5
+00:00:20,498 --> 00:00:30,507
+In scope, revenue under AED 50m: ASP by 31 Mar 2027.
+
+6
+00:00:30,627 --> 00:00:32,598
+List who you invoice.
+
+7
+00:00:32,718 --> 00:00:35,360
+Check for an exclusion.
+
+8
+00:00:35,480 --> 00:00:37,486
+Name an owner.
+
+9
+00:00:37,606 --> 00:00:40,433
+Our readiness work starts with scope.
+
+10
+00:00:40,553 --> 00:00:42,833
+Not sure? Send us a WhatsApp.

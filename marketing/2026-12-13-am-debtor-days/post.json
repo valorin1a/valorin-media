@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-13-am-debtor-days",
+ "date": "2026-12-13",
+ "service": "Accounting & MIS",
+ "format": "whiteboard chart + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 13 DEC 2026",
+    "head": "Terms say 30 days. *Really?*",
+    "lines": [
+     {
+      "say": "Your terms say thirty days. How long do customers really take?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "draw",
+    "kind": "bars",
+    "style": "board",
+    "kicker": "ILLUSTRATIVE EXAMPLE · DAYS",
+    "head": "Debtor days",
+    "h": 320,
+    "data": [
+     {
+      "label": "Terms",
+      "v": 30,
+      "d": "30",
+      "color": "teal"
+     },
+     {
+      "label": "Actual",
+      "v": 55,
+      "d": "55",
+      "color": "red"
+     }
+    ],
+    "drawAt": 1,
+    "after": {
+     "t": "1.8m ÷ 12m × 365 = *55 days*",
+     "at": 2,
+     "dt": 0.5
+    },
+    "src": "Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Debtor days answers that.",
+      "cap": "*Debtor days* answers that."
+     },
+     {
+      "say": "Illustration: one point eight million dirhams owed, on twelve million of yearly credit sales.",
+      "cap": "Owed *AED 1.8m* on *AED 12m* yearly credit sales."
+     },
+     {
+      "say": "Divide, then multiply by three hundred and sixty five: about fifty five days.",
+      "cap": "1.8 ÷ 12 × 365 = about *55 days*."
+     },
+     {
+      "say": "Those extra twenty five days hold roughly eight hundred thousand dirhams.",
+      "cap": "25 extra days: about *AED 0.8m*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "EVERY MONTH",
+    "head": "Make it *routine:*",
+    "items": [
+     {
+      "t": "Work it out each month",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Split it by customer",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Chase the largest gaps",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Work it out monthly.",
+      "cap": "Work it out *monthly*."
+     },
+     {
+      "say": "Split it by customer.",
+      "cap": "Split it by *customer*."
+     },
+     {
+      "say": "Chase the biggest gaps first.",
+      "cap": "Chase the *biggest gaps* first."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ACCOUNTING & MIS",
+    "q": "What are *your* debtor days?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Our M.I.S. advisory puts it in your monthly pack.",
+      "cap": "Our *MIS* advisory puts it in your monthly pack."
+     },
+     {
+      "say": "Want your number? Send us a WhatsApp.",
+      "cap": "Want your number? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

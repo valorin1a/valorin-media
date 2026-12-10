@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-15-am-corporate-tax-records-7-years",
+ "date": "2026-12-15",
+ "service": "Corporate tax",
+ "format": "quiz + checklist",
+ "video": {
+  "hookBg": "navy",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "QUICK QUIZ · 15 DEC 2026",
+    "head": "How long to keep *corporate tax* records?",
+    "lines": [
+     {
+      "say": "How long must you keep your corporate tax records?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "quiz",
+    "kicker": "QUICK QUIZ",
+    "q": "Corporate tax *records:*",
+    "options": [
+     "5 years",
+     "7 years",
+     "10 years"
+    ],
+    "answer": 1,
+    "optsAt": 0,
+    "revealAt": 1,
+    "lines": [
+     {
+      "say": "Five, seven, or ten years?",
+      "cap": "*5*, *7* or *10* years?",
+      "pause": 2.4
+     },
+     {
+      "say": "Seven years, counted from the end of the tax period they relate to.",
+      "cap": "*7 years* after the end of the tax period."
+     },
+     {
+      "say": "That's the Corporate Tax Law, Article fifty six.",
+      "cap": "Decree-Law No. 47 of 2022, *Art. 56*."
+     },
+     {
+      "say": "Exempt persons have records to keep too.",
+      "cap": "*Exempt persons* too."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "IN OUR VIEW",
+    "head": "Test your *archive:*",
+    "items": [
+     {
+      "t": "Check how long data is kept",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Keep old systems readable",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Give the archive an owner",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Check how long your system actually keeps data.",
+      "cap": "How long does your *system* keep data?"
+     },
+     {
+      "say": "Changing E.R.P.? Keep the old records readable.",
+      "cap": "New ERP? Keep *old records* readable."
+     },
+     {
+      "say": "And give the archive an owner.",
+      "cap": "Give the archive an *owner*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "CORPORATE TAX ADVISORY",
+    "q": "Could you *find* them?",
+    "disc": "General information only, not legal or tax advice. Other laws may set different periods. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our corporate tax advisory reviews your record trail.",
+      "cap": "Our *corporate tax* advisory reviews your record trail."
+     },
+     {
+      "say": "Want yours checked? Send us a WhatsApp.",
+      "cap": "Want yours checked? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}
