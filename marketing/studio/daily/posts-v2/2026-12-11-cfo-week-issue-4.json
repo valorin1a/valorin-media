@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-11-cfo-week-issue-4",
+ "date": "2026-12-11",
+ "series": "The CFO Week (Friday bulletin, issue 4, checklist theme)",
+ "service": "Banking, tax, e-invoicing",
+ "format": "four-part bulletin",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "THE CFO WEEK · ISSUE 4 · 11 DEC 2026",
+    "head": "The UAE Base Rate went up. Does your *2027 budget* know?",
+    "lines": [
+     {
+      "say": "The U A E base rate went up this week. Does your twenty twenty-seven budget know?",
+      "cap": "UAE Base Rate *went up*. Does your *2027 budget* know?"
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "LAST WEEK · 4 – 10 DEC",
+    "head": "Two *changes*",
+    "items": [
+     {
+      "t": "☑ Base Rate 4.15%",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     },
+     {
+      "t": "☑ VAT and cash decision",
+      "keep": true,
+      "at": 1,
+      "dt": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "The Central Bank base rate is now four point one five percent.",
+      "cap": "Base Rate now *4.15%*."
+     },
+     {
+      "say": "And there's a new decision on V A T for some cash payments.",
+      "cap": "New decision: *VAT* on some *cash payments*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "DO NEXT WEEK",
+    "head": "Tick *these*",
+    "items": [
+     {
+      "t": "☐ Floating-rate loans",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     },
+     {
+      "t": "☐ Cash suppliers",
+      "keep": true,
+      "at": 1,
+      "dt": 0
+     },
+     {
+      "t": "☐ Excise: 15 Dec",
+      "keep": true,
+      "at": 1,
+      "dt": 1.4
+     }
+    ],
+    "lines": [
+     {
+      "say": "Do: check your floating rate loans and their reset dates.",
+      "cap": "Check *floating-rate* loans and *reset dates*."
+     },
+     {
+      "say": "List who you pay in cash. Excise returns are due on the fifteenth.",
+      "cap": "List *cash* payments. *Excise* due *15 Dec*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "AVOID NEXT WEEK",
+    "head": "Drop *these*",
+    "items": [
+     {
+      "t": "✕ Last month's rate",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     },
+     {
+      "t": "✕ VAT on the last day",
+      "keep": true,
+      "at": 0,
+      "dt": 1.8
+     }
+    ],
+    "lines": [
+     {
+      "say": "Avoid forecasting at last month's rate, or leaving V A T to the twenty-eighth.",
+      "cap": "Avoid *old rates*, and *VAT* left to *28 Dec*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "COMING UP",
+    "head": "Diary *dates*",
+    "items": [
+     {
+      "t": "31 Dec: corporate tax*",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     },
+     {
+      "t": "1 Jan: e-invoicing*",
+      "keep": true,
+      "at": 1,
+      "dt": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "Thirty-first of December: corporate tax for March year ends.",
+      "cap": "*31 Dec*: corporate tax, March year-ends."
+     },
+     {
+      "say": "First of January: e-invoicing, for in scope businesses with revenue of fifty million dirhams or more.",
+      "cap": "*1 Jan*: e-invoicing, in scope, revenue *AED 50m+*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "THE CFO WEEK",
+    "q": "Which one is *yours?*",
+    "disc": "*31 Dec: periods ended 31 Mar 2026, unless the FTA sets another date. *1 Jan 2027: in-scope businesses, revenue AED 50m or more. Sources: CBUAE, MoF, FTA. General information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP.",
+    "lines": [
+     {
+      "say": "Which one is yours? Send us a WhatsApp, and we'll tell you what we'd do first.",
+      "cap": "Which one is *yours*? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ }
+}
