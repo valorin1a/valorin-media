@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-31-am-erp-first-invoice-of-2027",
+ "date": "2026-12-31",
+ "service": "ERP / Oracle advisory",
+ "format": "two-voice dialogue + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "voices": {
+   "n": "bm_george@0.85",
+   "o": "bf_emma@0.9"
+  },
+  "cast": {
+   "owner": {
+    "fig": "owner",
+    "name": "BUSINESS OWNER",
+    "voice": "o"
+   },
+   "lead": {
+    "fig": "adviser",
+    "name": "FINANCE LEAD",
+    "voice": "n"
+   }
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 31 DEC 2026",
+    "head": "First invoice of *2027?*",
+    "lines": [
+     {
+      "say": "Is your E.R.P. ready for the first invoice of twenty twenty seven?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "lines": [
+     {
+      "who": "owner",
+      "say": "We start the new year on Friday. Is the system ready?",
+      "bubble": "We start the new year on *Friday*. Is the system ready?"
+     },
+     {
+      "who": "lead",
+      "say": "Check the number sequence and the tax codes first.",
+      "bubble": "Check the *number sequence* and the *tax codes* first."
+     },
+     {
+      "who": "owner",
+      "say": "What goes wrong?",
+      "bubble": "What goes wrong?"
+     },
+     {
+      "who": "lead",
+      "say": "An old setting on the first invoices, then time spent fixing them.",
+      "bubble": "An *old setting* on the first invoices."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Before *Friday:*",
+    "items": [
+     {
+      "t": "New-year number sequence",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Tax codes current",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "January period open",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Set up the new year's number sequence.",
+      "cap": "New-year *number sequence*."
+     },
+     {
+      "say": "Confirm the tax codes are current.",
+      "cap": "Tax codes *current*."
+     },
+     {
+      "say": "And open January for posting.",
+      "cap": "*Open* January for posting."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ERP / ORACLE ADVISORY",
+    "q": "Is your *ERP* set for 2027?",
+    "disc": "General information only, not legal or tax advice. Our view. Illustrative conversation, not a real client. Oracle is a registered trademark of Oracle and/or its affiliates.",
+    "lines": [
+     {
+      "say": "Our E.R.P. and Oracle advisory checks the settings with you.",
+      "cap": "Our *ERP & Oracle* advisory checks the settings."
+     },
+     {
+      "say": "Starting the year? Send us a WhatsApp.",
+      "cap": "Starting the year? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

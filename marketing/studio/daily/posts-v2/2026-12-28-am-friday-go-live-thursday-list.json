@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-28-am-friday-go-live-thursday-list",
+ "date": "2026-12-28",
+ "service": "E-invoicing readiness",
+ "format": "founder photo + checklist",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 28 DEC 2026",
+    "head": "Friday is *go-live.* Thursday's list?",
+    "lines": [
+     {
+      "say": "Friday is go-live for in-scope businesses with revenue of fifty million dirhams or more. What is on your Thursday list?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "founder",
+    "mode": "photo",
+    "kicker": "FEDERAL TAX AUTHORITY, 25 OCT 2026 · IN SCOPE, AED 50M+",
+    "bubble": {
+     "t": "Three checks *before Friday.*",
+     "at": 2
+    },
+    "lines": [
+     {
+      "say": "The Federal Tax Authority lists the first of January, twenty twenty seven, as the date to implement.",
+      "cap": "In scope, AED 50m+: implement by *1 January 2027*."
+     },
+     {
+      "say": "Keep the last working days simple.",
+      "cap": "Keep the last days *simple*."
+     },
+     {
+      "say": "Three checks help.",
+      "cap": "*Three* checks help."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Thursday's *three checks:*",
+    "items": [
+     {
+      "t": "Provider connection tested",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Top customers' details complete",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "One person to call",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Is your provider connection tested?",
+      "cap": "Provider connection *tested*?"
+     },
+     {
+      "say": "Are your top customers' details complete?",
+      "cap": "Top customers' *details complete*?"
+     },
+     {
+      "say": "Does one person know who to call?",
+      "cap": "*One person* to call?"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Is your *list* ready?",
+    "disc": "General information only, not legal or tax advice. Our view. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP.",
+    "lines": [
+     {
+      "say": "Our e-invoicing advisory goes through the list with you.",
+      "cap": "Our *e-invoicing* advisory goes through the list."
+     },
+     {
+      "say": "Going live Friday? Send us a WhatsApp.",
+      "cap": "Going live Friday? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

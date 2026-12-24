@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-25-am-accruals-in-30-seconds",
+ "date": "2026-12-25",
+ "service": "Accounting & MIS",
+ "format": "whiteboard bars + checklist",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 25 DEC 2026",
+    "head": "December cost, *January bill?*",
+    "lines": [
+     {
+      "say": "A bill arrives in January for December work. Which year is the cost?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "draw",
+    "kind": "bars",
+    "style": "board",
+    "kicker": "ILLUSTRATIVE EXAMPLE · AED THOUSAND",
+    "head": "Same month, two profits",
+    "h": 320,
+    "data": [
+     {
+      "label": "Profit as booked",
+      "v": 100,
+      "d": "100",
+      "color": "teal"
+     },
+     {
+      "label": "With the accrual",
+      "v": 80,
+      "d": "80",
+      "color": "red"
+     }
+    ],
+    "drawAt": 0,
+    "after": {
+     "t": "The gap: *AED 20k*",
+     "at": 2,
+     "dt": 0.4
+    },
+    "src": "Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Say December profit shows a hundred thousand dirhams.",
+      "cap": "December profit shows *AED 100k*."
+     },
+     {
+      "say": "But a twenty thousand dirham bill for December work lands in January.",
+      "cap": "An *AED 20k* bill for December work lands in January."
+     },
+     {
+      "say": "Book an accrual, and December shows eighty thousand.",
+      "cap": "Book an accrual: December shows *AED 80k*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Three steps *before the close:*",
+    "items": [
+     {
+      "t": "List work done, not yet billed",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Book the cost in December",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Reverse it when the bill arrives",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "List December work not yet billed.",
+      "cap": "List work *done, not yet billed*."
+     },
+     {
+      "say": "Book that cost in December.",
+      "cap": "Book it in *December*."
+     },
+     {
+      "say": "Then reverse it when the bill arrives.",
+      "cap": "*Reverse* it when the bill arrives."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ACCOUNTING & MIS",
+    "q": "Is your *year-end close* complete?",
+    "disc": "General information only, not legal or tax advice. Our view. Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Our accounting and M.I.S. advisory supports your close.",
+      "cap": "Our *accounting & MIS* advisory supports your close."
+     },
+     {
+      "say": "Closing the year? Send us a WhatsApp, and we'll go through it with you.",
+      "cap": "Closing the year? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}
