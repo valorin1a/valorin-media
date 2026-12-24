@@ -1,0 +1,39 @@
+1
+00:00:00,060 --> 00:00:05,392
+Is your E.R.P. ready for the first invoice of twenty twenty seven?
+
+2
+00:00:05,512 --> 00:00:08,812
+We start the new year on Friday. Is the system ready?
+
+3
+00:00:08,932 --> 00:00:12,633
+Check the number sequence and the tax codes first.
+
+4
+00:00:12,753 --> 00:00:13,916
+What goes wrong?
+
+5
+00:00:14,036 --> 00:00:19,044
+An old setting on the first invoices, then time spent fixing them.
+
+6
+00:00:19,164 --> 00:00:22,225
+New-year number sequence.
+
+7
+00:00:22,345 --> 00:00:25,333
+Tax codes current.
+
+8
+00:00:25,453 --> 00:00:28,378
+Open January for posting.
+
+9
+00:00:28,498 --> 00:00:33,574
+Our ERP & Oracle advisory checks the settings.
+
+10
+00:00:33,694 --> 00:00:36,569
+Starting the year? Send us a WhatsApp.

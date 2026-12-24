@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-26-am-myth-under-50m-wait-until-july",
+ "date": "2026-12-26",
+ "service": "E-invoicing readiness",
+ "format": "myth/fact split + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "MYTH OR FACT · 26 DEC 2026",
+    "head": "Below AED 50m, *wait until July?*",
+    "lines": [
+     {
+      "say": "Myth or fact? Under fifty million dirhams, we can leave e-invoicing until July.",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "kicker": "THE DATES",
+    "myth": "Below AED 50m, *nothing before July.*",
+    "verdict": "MYTH",
+    "fact": "The ASP comes *first: 31 Mar 2027.*",
+    "src": "Federal Tax Authority news, 25 Oct 2026. For in-scope businesses.",
+    "strikeAt": 0,
+    "factAt": 1,
+    "lines": [
+     {
+      "say": "That's a myth.",
+      "cap": "That's a *myth*."
+     },
+     {
+      "say": "For in-scope businesses below fifty million dirhams, an accredited provider must be appointed by the thirty first of March.",
+      "cap": "In scope, below AED 50m: ASP by *31 March 2027*."
+     },
+     {
+      "say": "Implementation follows by the first of July.",
+      "cap": "Implementation by *1 July 2027*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Use the *quiet months:*",
+    "items": [
+     {
+      "t": "Confirm you are in scope",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "List invoice types and systems",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Name one owner",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "First, confirm whether you are in scope.",
+      "cap": "Confirm you are *in scope*."
+     },
+     {
+      "say": "Then list your invoice types and systems.",
+      "cap": "List *invoice types* and systems."
+     },
+     {
+      "say": "And name one person to own it.",
+      "cap": "Name *one owner*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Who *owns* your dates?",
+    "disc": "General information only, not legal or tax advice. Our view. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP.",
+    "lines": [
+     {
+      "say": "Our e-invoicing advisory helps you plan the steps.",
+      "cap": "Our *e-invoicing* advisory helps you plan."
+     },
+     {
+      "say": "Unsure which date applies? Message us on WhatsApp, and we'll check it with you.",
+      "cap": "Unsure which date applies? Message us on *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

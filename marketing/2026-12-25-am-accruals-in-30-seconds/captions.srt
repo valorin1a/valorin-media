@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:05,504
+A bill arrives in January for December work. Which year is the cost?
+
+2
+00:00:05,624 --> 00:00:09,883
+December profit shows AED 100k.
+
+3
+00:00:10,003 --> 00:00:15,095
+An AED 20k bill for December work lands in January.
+
+4
+00:00:15,215 --> 00:00:19,186
+Book an accrual: December shows AED 80k.
+
+5
+00:00:19,306 --> 00:00:22,309
+List work done, not yet billed.
+
+6
+00:00:22,429 --> 00:00:24,944
+Book it in December.
+
+7
+00:00:25,064 --> 00:00:28,010
+Reverse it when the bill arrives.
+
+8
+00:00:28,130 --> 00:00:33,584
+Our accounting & MIS advisory supports your close.
+
+9
+00:00:33,704 --> 00:00:38,292
+Closing the year? Send us a WhatsApp.

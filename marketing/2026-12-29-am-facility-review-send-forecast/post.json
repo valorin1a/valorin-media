@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-29-am-facility-review-send-forecast",
+ "date": "2026-12-29",
+ "service": "Banking & financing",
+ "format": "quiz + checklist",
+ "video": {
+  "hookBg": "navy",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "QUICK QUIZ · 29 DEC 2026",
+    "head": "Bank review in *Q1?*",
+    "lines": [
+     {
+      "say": "Facility review in the first quarter? Besides the year-end accounts, what helps the bank most?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "quiz",
+    "kicker": "QUICK QUIZ",
+    "q": "Send with the accounts? *Pick one.*",
+    "options": [
+     "Nothing extra",
+     "A 2027 forecast",
+     "Last year's tax return"
+    ],
+    "answer": 1,
+    "optsAt": 0,
+    "revealAt": 1,
+    "lines": [
+     {
+      "say": "Nothing extra, a twenty twenty seven forecast, or last year's tax return?",
+      "cap": "Nothing extra, a *2027 forecast*, or last year's tax return?",
+      "pause": 2.4
+     },
+     {
+      "say": "In our view, the forecast.",
+      "cap": "In our view: the *forecast*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Banks often look *forward:*",
+    "items": [
+     {
+      "t": "A 2027 budget",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "A 12-month cash forecast",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Repayments shown inside it",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Repayments come from future cash, not past profit.",
+      "cap": "Repayments come from *future cash*."
+     },
+     {
+      "say": "So send a budget and a twelve-month cash forecast.",
+      "cap": "Send a *budget* and a *12-month* forecast."
+     },
+     {
+      "say": "Show the repayments inside it. Each bank sets its own list.",
+      "cap": "Show the *repayments*. Each bank has its own list."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "BANKING & FINANCING",
+    "q": "What will the bank *see?*",
+    "disc": "General information only, not legal or tax advice. Our view; terms differ by bank. Valorin does not arrange, broker or guarantee financing.",
+    "lines": [
+     {
+      "say": "Our banking and financing advisory helps you prepare.",
+      "cap": "Our *banking & financing* advisory helps you prepare."
+     },
+     {
+      "say": "Building your forecast? Tell us on WhatsApp what the bank asked for.",
+      "cap": "Tell us on *WhatsApp* what the bank asked for."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

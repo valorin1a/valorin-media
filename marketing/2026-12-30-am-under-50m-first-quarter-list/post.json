@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-30-am-under-50m-first-quarter-list",
+ "date": "2026-12-30",
+ "service": "E-invoicing readiness",
+ "format": "document zoom",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 30 DEC 2026",
+    "head": "Below AED 50m? *Q1 has a deadline.*",
+    "lines": [
+     {
+      "say": "In scope and below fifty million dirhams? The first quarter of twenty twenty seven has a deadline in it.",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "Q1 2027 LIST",
+      "sub": "Federal Tax Authority news, 25 Oct 2026",
+      "rows": [
+       [
+        "ASP appointed by",
+        "31 Mar 2027"
+       ],
+       [
+        "Implement by",
+        "1 Jul 2027"
+       ],
+       [
+        "Our first step",
+        "List invoice types"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "hit",
+      "note": "In-scope, below AED 50m",
+      "dy": 0
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "good",
+      "dy": 0
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 2,
+      "cls": "good",
+      "note": "Our view",
+      "dy": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "An accredited provider must be appointed by the thirty first of March.",
+      "cap": "ASP due *31 March 2027*."
+     },
+     {
+      "say": "Implementation follows by the first of July.",
+      "cap": "Implement by *1 July 2027*."
+     },
+     {
+      "say": "We'd start in January, by listing every invoice type you issue.",
+      "cap": "Start in January: list *every invoice type*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Then *two more:*",
+    "items": [
+     {
+      "t": "Check what your ERP can send",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Tidy customer details",
+      "at": 1,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Then check what your E.R.P. can send.",
+      "cap": "Check what your *ERP* can send."
+     },
+     {
+      "say": "And tidy your customer details.",
+      "cap": "Tidy your *customer details*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Where will you *start?*",
+    "disc": "General information only, not legal or tax advice. Our view. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP.",
+    "lines": [
+     {
+      "say": "Our e-invoicing advisory plans the steps with you.",
+      "cap": "Our *e-invoicing* advisory plans the steps."
+     },
+     {
+      "say": "Starting in January? Message us on WhatsApp, and we'll list your invoice types with you.",
+      "cap": "Starting in January? Message us on *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

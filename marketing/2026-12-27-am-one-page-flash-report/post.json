@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-27-am-one-page-flash-report",
+ "date": "2026-12-27",
+ "service": "Fractional CFO",
+ "format": "document zoom + checklist",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 27 DEC 2026",
+    "head": "Your report in *one page?*",
+    "lines": [
+     {
+      "say": "Does your monthly management report fit on one page?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "ONE-PAGE FLASH",
+      "sub": "Illustrative example, not a real company.",
+      "rows": [
+       [
+        "Cash in bank",
+        "AED 410k"
+       ],
+       [
+        "Debtors over 60 days",
+        "AED 95k"
+       ],
+       [
+        "Profit vs budget",
+        "-AED 12k"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good",
+      "dy": 0
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "hit",
+      "note": "Chase these first",
+      "dy": 0
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 2,
+      "cls": "hit",
+      "dy": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "Start with the cash in the bank.",
+      "cap": "Start with *cash in the bank*."
+     },
+     {
+      "say": "Then the debtors who are over sixty days overdue.",
+      "cap": "Then *debtors* over 60 days."
+     },
+     {
+      "say": "Then profit, measured against the budget.",
+      "cap": "Then *profit against budget*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Under each number, *one line:*",
+    "items": [
+     {
+      "t": "What changed",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Why it changed",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "What we do next",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Under each number, say what changed.",
+      "cap": "Say what *changed*."
+     },
+     {
+      "say": "Say why it changed.",
+      "cap": "Say *why*."
+     },
+     {
+      "say": "And say what happens next.",
+      "cap": "Say what *happens next*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "FRACTIONAL CFO",
+    "q": "Would your *board* read it?",
+    "disc": "General information only, not legal or tax advice. Our view. Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Our fractional C.F.O. advisory helps you design your monthly report.",
+      "cap": "Our *fractional CFO* advisory helps design your monthly report."
+     },
+     {
+      "say": "Want a clearer monthly view? Message us on WhatsApp.",
+      "cap": "Want a clearer monthly view? Message us on *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}
