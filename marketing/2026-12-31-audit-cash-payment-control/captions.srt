@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:06,271
+How you pay matters for input tax.
+
+2
+00:00:06,391 --> 00:00:10,441
+Build the control first.
+
+3
+00:00:10,561 --> 00:00:18,271
+AED 100,000 per cash supply.
+
+4
+00:00:18,391 --> 00:00:23,279
+AED 1,000,000 per 12 months.
+
+5
+00:00:23,399 --> 00:00:27,808
+No splitting to stay under.
+
+6
+00:00:27,928 --> 00:00:32,441
+Record method and supply date.
+
+7
+00:00:32,561 --> 00:00:36,228
+A cash list each month-end.
+
+8
+00:00:36,348 --> 00:00:40,171
+A running total for the approver.
+
+9
+00:00:40,291 --> 00:00:46,514
+A second look? Send us a WhatsApp.

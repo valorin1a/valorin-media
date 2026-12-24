@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:03,915
+Keep a rejection log.
+
+2
+00:00:04,035 --> 00:00:07,243
+One line per failed invoice.
+
+3
+00:00:07,363 --> 00:00:09,282
+The invoice type.
+
+4
+00:00:09,402 --> 00:00:11,008
+The reason shown.
+
+5
+00:00:11,128 --> 00:00:12,325
+Who fixed it.
+
+6
+00:00:12,445 --> 00:00:14,079
+And how long.
+
+7
+00:00:14,199 --> 00:00:25,914
+Due by 1 January 2027.
+
+8
+00:00:26,034 --> 00:00:30,521
+End of January: a fix-first list.
+
+9
+00:00:30,641 --> 00:00:35,765
+Who keeps it? Send us a WhatsApp.

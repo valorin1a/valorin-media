@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-31-audit-cash-payment-control",
+ "date": "2026-12-31",
+ "series": "Audit & Risk (weekly service post)",
+ "service": "Audit & Risk",
+ "format": "three controls list",
+ "video": {
+  "hookBg": "sand",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "AUDIT & RISK · 31 DEC 2026",
+    "head": "Cash payments need a *control*",
+    "lines": [
+     {
+      "say": "From the first of January, how you pay a supplier matters for input tax recovery.",
+      "cap": "How you pay matters for *input tax*."
+     },
+     {
+      "say": "So put the control in place before the first cash payment.",
+      "cap": "Build the *control* first."
+     }
+    ]
+   },
+   {
+    "type": "hook",
+    "kicker": "THE THRESHOLD",
+    "head": "*AED 100,000*",
+    "sub": "Input tax recovery threshold: for each supply paid in cash, and AED 1,000,000 across any 12 consecutive months. Supplies made on or after 1 Jan 2027 · UAE Ministry of Finance, 9 Dec 2026.",
+    "subAt": 0,
+    "lines": [
+     {
+      "say": "For input tax recovery, the threshold is one hundred thousand dirhams for each supply paid in cash.",
+      "cap": "AED 100,000 per *cash supply*."
+     },
+     {
+      "say": "And one million dirhams across any twelve consecutive months.",
+      "cap": "AED 1,000,000 per *12 months*."
+     },
+     {
+      "say": "Splitting payments to stay under the thresholds is prohibited.",
+      "cap": "No *splitting* to stay under."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "THREE CONTROLS",
+    "head": "Put in place before 1 January",
+    "items": [
+     {
+      "t": "Payment method and supply date on every payment",
+      "at": 0,
+      "dt": 0.3,
+      "keep": true
+     },
+     {
+      "t": "Month-end cash list by supplier",
+      "at": 1,
+      "dt": 0,
+      "keep": true
+     },
+     {
+      "t": "Running 12-month cash total for the approver",
+      "at": 2,
+      "dt": 0,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Record the payment method and supply date on every payment.",
+      "cap": "Record *method and supply date*."
+     },
+     {
+      "say": "Review a cash list by supplier each month-end.",
+      "cap": "A *cash list* each month-end."
+     },
+     {
+      "say": "And show the approver a running twelve-month total.",
+      "cap": "A *running total* for the approver."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "AUDIT & RISK",
+    "q": "Does your approver *see the total?*",
+    "disc": "Source: UAE Ministry of Finance, 9 Dec 2026. Risk and controls support is advisory: Valorin is not an audit firm or a registered tax agent. General information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Want a second look at your payment controls? Send us a WhatsApp, and we'll go through them with you.",
+      "cap": "A second look? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ }
+}

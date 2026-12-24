@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-29-einv-rejection-log",
+ "date": "2026-12-29",
+ "series": "E-Invoicing Brief (weekly service post)",
+ "service": "E-invoicing",
+ "format": "rejection log document",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "E-INVOICING BRIEF · 29 DEC 2026",
+    "head": "Keep a *rejection log*",
+    "lines": [
+     {
+      "say": "Start a rejection log before the first of January.",
+      "cap": "Keep a *rejection log*."
+     },
+     {
+      "say": "One line for every invoice that fails.",
+      "cap": "One line per *failed invoice*."
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "kicker": "ILLUSTRATIVE LOG",
+    "head": "Four *columns*",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "REJECTION LOG",
+      "sub": "Illustrative · not a real company",
+      "rows": [
+       [
+        "Invoice type",
+        "Credit note"
+       ],
+       [
+        "Reason shown",
+        "From the message"
+       ],
+       [
+        "Fixed by",
+        "Name"
+       ],
+       [
+        "Time to fix",
+        "Hours"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good"
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "good"
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 2,
+      "cls": "good"
+     },
+     {
+      "at": 3,
+      "doc": 0,
+      "row": 3,
+      "cls": "good"
+     }
+    ],
+    "src": "Illustrative log, not a real company.",
+    "lines": [
+     {
+      "say": "Note the invoice type.",
+      "cap": "The *invoice type*."
+     },
+     {
+      "say": "The reason shown.",
+      "cap": "The *reason shown*."
+     },
+     {
+      "say": "Who fixed it.",
+      "cap": "Who *fixed it*."
+     },
+     {
+      "say": "And how long it took.",
+      "cap": "And *how long*."
+     }
+    ]
+   },
+   {
+    "type": "hook",
+    "kicker": "DEADLINE",
+    "head": "*1 January 2027*",
+    "sub": "In-scope businesses with annual revenue above AED 50m must implement e-invoicing no later than this date · UAE Ministry of Finance, 10 May 2026, amending Ministerial Decision No. 244 of 2025.",
+    "subAt": 0,
+    "lines": [
+     {
+      "say": "In-scope businesses above fifty million dirhams in annual revenue must implement e-invoicing no later than the first of January, twenty twenty-seven.",
+      "cap": "Due by *1 January 2027*."
+     },
+     {
+      "say": "By the end of January, the log can give you a fix-first list.",
+      "cap": "End of January: a *fix-first list*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Who owns your *log?*",
+    "disc": "Source: UAE Ministry of Finance, 10 May 2026. General information only, not legal or tax advice. Valorin is not an ASP. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Illustrative log, not a real company.",
+    "lines": [
+     {
+      "say": "Not sure who should keep it? Send us a WhatsApp, and we'll set it up with you.",
+      "cap": "Who keeps it? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ }
+}
