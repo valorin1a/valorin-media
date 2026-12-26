@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:05,285
+Before any ERP go-live, which tests should your team run first?
+
+2
+00:00:05,985 --> 00:00:13,281
+In our method, three tests come first: credit notes, rejected documents and buyer master data.
+
+3
+00:00:13,981 --> 00:00:18,027
+Test credit notes against their original invoices.
+
+4
+00:00:18,027 --> 00:00:22,882
+Test rejected documents, each with a fix path and an owner.
+
+5
+00:00:22,882 --> 00:00:26,119
+Test buyer data, tax IDs and addresses.
+
+6
+00:00:26,819 --> 00:00:29,983
+We help your ERP team plan these tests.
+
+7
+00:00:29,983 --> 00:00:33,795
+Valorin is not an accredited service provider.
+
+8
+00:00:34,495 --> 00:00:39,073
+Message us on WhatsApp to review your go-live tests.
+
+9
+00:00:39,073 --> 00:00:43,562
+General information only, not legal or tax advice.

@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,894
+Got three e-invoicing quotes that don't look alike?
+
+2
+00:00:03,894 --> 00:00:07,823
+Put them on one scope sheet before you compare prices.
+
+3
+00:00:08,523 --> 00:00:12,782
+In our method, every provider quotes against the same sheet.
+
+4
+00:00:12,782 --> 00:00:16,331
+That makes three quotes comparable, line by line.
+
+5
+00:00:17,031 --> 00:00:26,098
+The sheet lists the invoice types and entities, the exit and data terms, and the testing scope agreed before the price.
+
+6
+00:00:26,798 --> 00:00:30,418
+We help you write the sheet and compare the answers.
+
+7
+00:00:30,418 --> 00:00:35,779
+Valorin is not an accredited service provider, and we do not rank providers.
+
+8
+00:00:36,479 --> 00:00:39,902
+Message us on WhatsApp for a scope sheet.
+
+9
+00:00:39,902 --> 00:00:44,159
+General information only, not legal or tax advice.
