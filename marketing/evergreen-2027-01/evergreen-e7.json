@@ -1,0 +1,65 @@
+{
+ "series": "Evergreen E7 (dialogue)",
+ "service": "Fractional CFO",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "Do you need a *fractional CFO,* or a bookkeeper?",
+    "lines": [
+     {
+      "say": "Do you need a fractional CFO, or a bookkeeper?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "lines": [
+     {
+      "who": "owner",
+      "say": "Our books are kept. Do we still need a CFO?",
+      "bubble": "Our books are kept. Do we still need a *CFO*?"
+     },
+     {
+      "who": "lead",
+      "say": "Bookkeeping records what happened. A CFO decides what to do next.",
+      "bubble": "Bookkeeping records *what happened*. A CFO decides *what next*."
+     },
+     {
+      "who": "owner",
+      "say": "So when is it time?",
+      "bubble": "So when is it time?"
+     },
+     {
+      "who": "lead",
+      "say": "When the decisions get bigger than the records. Our view.",
+      "bubble": "When decisions get bigger than the records. *Our view.*"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "FRACTIONAL CFO",
+    "q": "Which one does *your* business need?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Tell us where the decisions are getting harder.",
+      "cap": "Tell us where the decisions are getting harder."
+     },
+     {
+      "say": "WhatsApp works best.",
+      "cap": "WhatsApp works best."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e7",
+ "date": "evergreen",
+ "format": "Evergreen E7 (dialogue)"
+}

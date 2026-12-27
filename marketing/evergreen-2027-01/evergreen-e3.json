@@ -1,0 +1,65 @@
+{
+ "series": "Evergreen E3 (dialogue)",
+ "service": "Accounting & MIS",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "Who should *own* the month-end close?",
+    "lines": [
+     {
+      "say": "Who should own the month-end close?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "lines": [
+     {
+      "who": "owner",
+      "say": "Is the close the controller's job, or mine?",
+      "bubble": "Is the close the controller's job, or *mine*?"
+     },
+     {
+      "who": "lead",
+      "say": "Both. The owner sets the deadline. The controller runs the steps.",
+      "bubble": "Both. The owner sets the *deadline*. The controller runs the steps."
+     },
+     {
+      "who": "owner",
+      "say": "And when a step is late?",
+      "bubble": "And when a step is late?"
+     },
+     {
+      "who": "lead",
+      "say": "Then the owner asks one question: which step, and why?",
+      "bubble": "Then ask one question: *which step*, and why?"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ACCOUNTING & MIS",
+    "q": "Who owns *your* close?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Tell us how your close is split between owner and team.",
+      "cap": "Tell us how your close is split between owner and team."
+     },
+     {
+      "say": "WhatsApp works best.",
+      "cap": "WhatsApp works best."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e3",
+ "date": "evergreen",
+ "format": "Evergreen E3 (dialogue)"
+}

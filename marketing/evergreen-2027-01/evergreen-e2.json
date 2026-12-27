@@ -1,0 +1,96 @@
+{
+ "series": "Evergreen E2 (document zoom)",
+ "service": "Accounting & MIS",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "Why does the month *never close* on time?",
+    "lines": [
+     {
+      "say": "Why does the month never close on time?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "CLOSE CHECKLIST",
+      "sub": "Illustrative example, not a real company",
+      "rows": [
+       [
+        "Bank reconciled",
+        "Day 2"
+       ],
+       [
+        "Supplier invoices in",
+        "Day 3"
+       ],
+       [
+        "Accruals booked",
+        "Day 4"
+       ],
+       [
+        "Revenue agreed to ledger",
+        "Day 9"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 3,
+      "cls": "hit",
+      "note": "Usually the late one",
+      "dy": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "Usually it is one line on the checklist.",
+      "cap": "Usually it is *one line*.",
+      "speed": 0.86
+     },
+     {
+      "say": "Revenue is often agreed last, against the ledger.",
+      "cap": "Revenue, agreed *last*.",
+      "speed": 0.9,
+      "pause": 0.4
+     },
+     {
+      "say": "Agree it earlier, with the ledger open in front of you.",
+      "cap": "Agree it *earlier*.",
+      "speed": 0.9
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ACCOUNTING & MIS",
+    "q": "Which line *slips* for you?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Tell us which line slips, and we will look at it with you.",
+      "cap": "Tell us which line slips, and we will look at it with you."
+     },
+     {
+      "say": "WhatsApp is the quickest way.",
+      "cap": "WhatsApp is the quickest way."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e2",
+ "date": "evergreen",
+ "format": "Evergreen E2 (document zoom)"
+}

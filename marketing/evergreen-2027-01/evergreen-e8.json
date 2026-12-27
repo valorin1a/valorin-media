@@ -1,0 +1,51 @@
+{
+ "series": "Evergreen E8 (single-line card)",
+ "service": "Banking & financing",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "How many days until you know your *cash position?*",
+    "lines": [
+     {
+      "say": "How many days until you know your cash position?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "hook",
+    "kicker": "ONE QUESTION",
+    "head": "Ask it *this week.*",
+    "lines": [
+     {
+      "say": "Ask your team how many days it takes. If nobody knows, the cash report needs work. Our view.",
+      "cap": "Nobody knows? The cash report needs *work*. Our view."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "BANKING & FINANCING",
+    "q": "Would your bank get the answer *faster?*",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Tell us how long your cash report takes, and we will look at it with you.",
+      "cap": "Tell us how long your cash report takes, and we will look at it with you."
+     },
+     {
+      "say": "WhatsApp works best.",
+      "cap": "WhatsApp works best."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e8",
+ "date": "evergreen",
+ "format": "Evergreen E8 (single-line card)"
+}

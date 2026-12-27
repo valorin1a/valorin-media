@@ -1,0 +1,68 @@
+{
+ "series": "Evergreen E1 (quiz)",
+ "service": "Fractional CFO",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "Budget or forecast: *which one does your board get?*",
+    "lines": [
+     {
+      "say": "Budget or forecast. Which one does your board get?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "quiz",
+    "kicker": "QUICK QUIZ",
+    "q": "Which one shows *where cash really lands?*",
+    "options": [
+     "Budget",
+     "Forecast",
+     "Both"
+    ],
+    "answer": 1,
+    "optsAt": 1,
+    "revealAt": 2,
+    "lines": [
+     {
+      "say": "The budget is the plan the board signed off.",
+      "cap": "The budget is the plan *signed off*."
+     },
+     {
+      "say": "Which one shows where cash really lands each month?",
+      "cap": "Which shows where cash *really lands*?",
+      "pause": 2.0
+     },
+     {
+      "say": "The forecast. Most boards want both.",
+      "cap": "The forecast. Most boards want *both*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "FRACTIONAL CFO",
+    "q": "Which one does *your* board get?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Most boards want both, kept in step each month.",
+      "cap": "Most boards want both, kept in step each month."
+     },
+     {
+      "say": "Send us a WhatsApp and we will look at it with you.",
+      "cap": "Send us a WhatsApp and we will look at it with you."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e1",
+ "date": "evergreen",
+ "format": "Evergreen E1 (quiz)"
+}

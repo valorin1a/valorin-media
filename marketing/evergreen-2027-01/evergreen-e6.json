@@ -1,0 +1,96 @@
+{
+ "series": "Evergreen E6 (checklist)",
+ "service": "Audit & risk",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "What do you keep for *the audit file?*",
+    "lines": [
+     {
+      "say": "What do you keep for the audit file, and where?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "AUDIT FILE",
+      "sub": "Illustrative example, not a real company",
+      "rows": [
+       [
+        "Bank confirmations",
+        "Kept"
+       ],
+       [
+        "Signed contracts",
+        "Kept"
+       ],
+       [
+        "Stock count sheets",
+        "Kept"
+       ],
+       [
+        "Adjusting entries, with reasons",
+        "Missing"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 3,
+      "cls": "hit",
+      "note": "Usually the gap",
+      "dy": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "Most files have the basics.",
+      "cap": "Most files have the *basics*.",
+      "speed": 0.88
+     },
+     {
+      "say": "The gap is often the reason behind each adjustment.",
+      "cap": "The gap is the *reason*.",
+      "speed": 0.9,
+      "pause": 0.4
+     },
+     {
+      "say": "Write the reason down when you post it.",
+      "cap": "Write the reason *when you post it*.",
+      "speed": 0.9
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "AUDIT & RISK",
+    "q": "What is missing from *your* file?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Tell us what your auditors ask for most, and we will look at it with you.",
+      "cap": "Tell us what your auditors ask for most, and we will look at it with you."
+     },
+     {
+      "say": "WhatsApp works best.",
+      "cap": "WhatsApp works best."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e6",
+ "date": "evergreen",
+ "format": "Evergreen E6 (checklist)"
+}

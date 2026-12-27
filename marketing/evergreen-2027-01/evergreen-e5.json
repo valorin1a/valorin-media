@@ -1,0 +1,77 @@
+{
+ "series": "Evergreen E5 (strike list)",
+ "service": "ERP & Oracle",
+ "video": {
+  "hookBg": "navy",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "Three questions before you pick an ERP *partner?*",
+    "lines": [
+     {
+      "say": "Three questions before you pick an ERP partner?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "ASK THESE FIRST",
+    "head": "Three things, *in plain words:*",
+    "items": [
+     {
+      "t": "Who owns the data if we leave?",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "What does a change request cost?",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Who fixes a failed go-live?",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "First, who owns your data if you leave?",
+      "cap": "Who *owns* your data if you leave?"
+     },
+     {
+      "say": "Second, what does a change request really cost?",
+      "cap": "What does a change *really* cost?",
+      "pause": 0.4
+     },
+     {
+      "say": "And third, if go-live breaks, whose name is on the fix?",
+      "cap": "If go-live breaks, *whose name*?"
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ERP & ORACLE",
+    "q": "Got a contract *open* now?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Send us the draft. We will read the boring parts with you.",
+      "cap": "Send us the draft. We will read the boring parts with you."
+     },
+     {
+      "say": "WhatsApp works best.",
+      "cap": "WhatsApp works best."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e5",
+ "date": "evergreen",
+ "format": "Evergreen E5 (strike list)"
+}

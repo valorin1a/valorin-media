@@ -1,0 +1,87 @@
+{
+ "series": "Evergreen E4 (quiz)",
+ "service": "Accounting & MIS",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S",
+    "head": "Which line *slips* for you?",
+    "lines": [
+     {
+      "say": "Which line slips for you?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "MONTH-END STEPS",
+      "sub": "Illustrative example, not a real company",
+      "rows": [
+       [
+        "Cash agreed",
+        "Day 2"
+       ],
+       [
+        "Payroll posted",
+        "Day 3"
+       ],
+       [
+        "Revenue agreed to ledger",
+        "Day 9"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 2,
+      "cls": "hit",
+      "note": "Often the late one",
+      "dy": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "Cash, payroll or revenue. Which one slips most often?",
+      "cap": "Cash, payroll or revenue?",
+      "speed": 0.9,
+      "pause": 0.5
+     },
+     {
+      "say": "In many teams, it is revenue, agreed late.",
+      "cap": "Often *revenue*, agreed late.",
+      "speed": 0.9
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ACCOUNTING & MIS",
+    "q": "Which line *slips* for *you*?",
+    "disc": "General information only, not legal or tax advice. Illustrative example, not a real company. Our view.",
+    "lines": [
+     {
+      "say": "Tell us which one, and we will look at it with you.",
+      "cap": "Tell us which one, and we will look at it with you."
+     },
+     {
+      "say": "WhatsApp is the quickest way.",
+      "cap": "WhatsApp is the quickest way."
+     }
+    ]
+   }
+  ]
+ },
+ "id": "evergreen-e4",
+ "date": "evergreen",
+ "format": "Evergreen E4 (quiz)"
+}
