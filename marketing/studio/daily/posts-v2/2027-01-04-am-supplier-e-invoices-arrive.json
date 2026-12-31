@@ -1,0 +1,117 @@
+{
+ "id": "2027-01-04-am-supplier-e-invoices-arrive",
+ "date": "2027-01-04",
+ "service": "E-invoicing readiness",
+ "format": "two-voice dialogue + checklist",
+ "video": {
+  "hookBg": "navy",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 4 JAN 2027",
+    "head": "We send e-invoices. *And receive them?*",
+    "lines": [
+     {
+      "say": "Issuing e-invoices is one half. Who handles the ones you receive?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "lines": [
+     {
+      "who": "owner",
+      "say": "Sales can issue e-invoices. What about our suppliers' invoices?",
+      "bubble": "Sales can issue them. What about *suppliers'* invoices?"
+     },
+     {
+      "who": "lead",
+      "say": "For in-scope businesses, recipients process them through the system too.",
+      "bubble": "In scope? Recipients process them *through the system* too."
+     },
+     {
+      "who": "owner",
+      "say": "So accounts payable changes?",
+      "bubble": "So *accounts payable* changes?"
+     },
+     {
+      "who": "lead",
+      "say": "Yes. Someone needs to receive, check and post each one.",
+      "bubble": "Someone needs to *receive, check and post* each one."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "For accounts payable:",
+    "items": [
+     {
+      "t": "Name who receives",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Match to the order",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Post to the ledger",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Name the person who receives them.",
+      "cap": "Name who *receives*."
+     },
+     {
+      "say": "Match each one to the order.",
+      "cap": "Match to the *order*."
+     },
+     {
+      "say": "Then post it to the ledger.",
+      "cap": "Post to the *ledger*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Who *receives* yours?",
+    "disc": "General information only, not legal or tax advice. For in-scope businesses; source: Ministerial Decision No. 243 of 2025, Art. 6(3), UAE Ministry of Finance. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP. Illustrative conversation, not a real client.",
+    "lines": [
+     {
+      "say": "Then fewer invoices wait unseen. Our e-invoicing advisory maps the receiving side.",
+      "cap": "Our *e-invoicing* advisory maps the receiving side."
+     },
+     {
+      "say": "Not sure who owns it? Send us a WhatsApp.",
+      "cap": "Not sure who owns it? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ],
+  "voices": {
+   "n": "bm_george@0.85",
+   "o": "bf_emma@0.9"
+  },
+  "cast": {
+   "owner": {
+    "fig": "owner",
+    "name": "BUSINESS OWNER",
+    "voice": "o"
+   },
+   "lead": {
+    "fig": "adviser",
+    "name": "FINANCE LEAD",
+    "voice": "n"
+   }
+  }
+ },
+ "series": "daily video (new look)"
+}

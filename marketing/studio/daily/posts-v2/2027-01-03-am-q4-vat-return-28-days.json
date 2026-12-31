@@ -1,0 +1,137 @@
+{
+ "id": "2027-01-03-am-q4-vat-return-28-days",
+ "date": "2027-01-03",
+ "service": "VAT advisory",
+ "format": "document zoom + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 3 JAN 2027",
+    "head": "Quarter ended 31 December. *How long* to file VAT?",
+    "lines": [
+     {
+      "say": "V.A.T. quarter ended on the thirty-first of December. How long to file?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "kicker": "ILLUSTRATIVE EXAMPLE",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "VAT RETURN · QUARTERLY",
+      "sub": "Tax period ends 31 Dec",
+      "rows": [
+       [
+        "Tax period ends",
+        "31 Dec"
+       ],
+       [
+        "Days allowed",
+        "28"
+       ],
+       [
+        "Due (example)",
+        "28 Jan"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good"
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "hit"
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 2,
+      "cls": "hit",
+      "note": "Check your own period"
+     }
+    ],
+    "src": "Federal Tax Authority: file and pay within 28 days from the end of the tax period. Your period may differ.",
+    "lines": [
+     {
+      "say": "For a period ending the thirty-first of December,",
+      "cap": "Period ends *31 December*."
+     },
+     {
+      "say": "the Federal Tax Authority allows twenty-eight days, to file the return and pay.",
+      "cap": "*28 days* to file and pay."
+     },
+     {
+      "say": "That points to the twenty-eighth of January. Check your own tax period.",
+      "cap": "Points to *28 January*. Check your period."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "This week:",
+    "items": [
+     {
+      "t": "Confirm your tax period",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Reconcile VAT to the ledger",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Plan the payment",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Confirm your own tax period.",
+      "cap": "Confirm your *tax period*."
+     },
+     {
+      "say": "Reconcile VAT to the ledger.",
+      "cap": "Reconcile VAT to the *ledger*."
+     },
+     {
+      "say": "And plan the payment, so the date is no surprise.",
+      "cap": "Plan the *payment*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "VAT ADVISORY",
+    "q": "Does your VAT *match* the ledger?",
+    "disc": "General information only, not legal or tax advice. Source: Federal Tax Authority, filing VAT returns and making payments. Valorin is an independent advisory firm, not affiliated with the FTA or MoF.",
+    "lines": [
+     {
+      "say": "Our V.A.T. advisory reviews figures before you file.",
+      "cap": "Our *VAT* advisory reviews figures before you file."
+     },
+     {
+      "say": "Want a second look? Message us.",
+      "cap": "Want a second look? Message us on *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

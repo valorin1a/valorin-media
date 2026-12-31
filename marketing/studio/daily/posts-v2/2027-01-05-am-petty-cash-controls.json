@@ -1,0 +1,140 @@
+{
+ "id": "2027-01-05-am-petty-cash-controls",
+ "date": "2027-01-05",
+ "service": "Audit & risk",
+ "format": "document zoom + checklist",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 5 JAN 2027",
+    "head": "Petty cash is small. *Who counts it?*",
+    "lines": [
+     {
+      "say": "Petty cash is small. Who counts it, and how often?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "kicker": "ILLUSTRATIVE EXAMPLE",
+    "viewH": 520,
+    "docs": [
+     {
+      "title": "PETTY CASH COUNT · 5 JAN",
+      "sub": "Illustrative example",
+      "rows": [
+       [
+        "Float",
+        "AED 2,000"
+       ],
+       [
+        "Receipts",
+        "AED 1,640"
+       ],
+       [
+        "Cash counted",
+        "AED 300"
+       ],
+       [
+        "Unexplained",
+        "AED 60"
+       ]
+      ]
+     }
+    ],
+    "focus": [
+     {
+      "at": 0,
+      "doc": 0,
+      "row": 0,
+      "cls": "good"
+     },
+     {
+      "at": 1,
+      "doc": 0,
+      "row": 1,
+      "cls": "hit"
+     },
+     {
+      "at": 2,
+      "doc": 0,
+      "row": 3,
+      "cls": "hit",
+      "note": "Small gaps are still gaps"
+     }
+    ],
+    "lines": [
+     {
+      "say": "An illustrative float of two thousand dirhams.",
+      "cap": "Float: *AED 2,000*."
+     },
+     {
+      "say": "Receipts total sixteen hundred and forty. Three hundred is in the box.",
+      "cap": "Receipts *1,640*. Cash *300*."
+     },
+     {
+      "say": "Sixty dirhams is unexplained.",
+      "cap": "*AED 60* unexplained."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "PETTY CASH, OUR VIEW",
+    "head": "Three *habits:*",
+    "items": [
+     {
+      "t": "Count on a set day",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Someone else counts",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Explain every difference",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Count on a set day.",
+      "cap": "Count on a *set day*."
+     },
+     {
+      "say": "Someone other than the holder counts.",
+      "cap": "Someone *else* counts."
+     },
+     {
+      "say": "Explain every difference in writing.",
+      "cap": "Explain *every difference*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "AUDIT & RISK",
+    "q": "Who *counts* petty cash?",
+    "disc": "General information only, not legal or tax advice. Our view; audit-readiness advice only. Valorin is not an audit firm. Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Then small gaps get caught early. Our audit and risk advisory helps review cash controls.",
+      "cap": "Our *audit & risk* advisory helps review cash controls."
+     },
+     {
+      "say": "Want a cash controls review? Talk to us.",
+      "cap": "Want a cash controls review? *Talk to us*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

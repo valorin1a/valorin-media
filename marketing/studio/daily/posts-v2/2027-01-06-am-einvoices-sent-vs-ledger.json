@@ -1,0 +1,116 @@
+{
+ "id": "2027-01-06-am-einvoices-sent-vs-ledger",
+ "date": "2027-01-06",
+ "service": "E-invoicing readiness",
+ "format": "whiteboard bars + checklist",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "ILLUSTRATIVE NUMBERS · 6 JAN 2027",
+    "head": "Ledger says 420. *Sent says 412.*",
+    "lines": [
+     {
+      "say": "Do the invoices in your sales ledger match the e-invoices you actually sent?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "draw",
+    "kind": "bars",
+    "style": "board",
+    "kicker": "FIRST WEEK, ILLUSTRATIVE",
+    "h": 420,
+    "data": [
+     {
+      "label": "In ledger",
+      "v": 420,
+      "d": "420"
+     },
+     {
+      "label": "Sent",
+      "v": 412,
+      "d": "412",
+      "color": "teal"
+     }
+    ],
+    "note": {
+     "text": "8 to explain",
+     "i": 1,
+     "at": 2
+    },
+    "src": "Go-live 1 Jan 2027 for in-scope businesses with revenue of AED 50m or more (UAE Ministry of Finance, 10 May 2026). Numbers illustrative.",
+    "lines": [
+     {
+      "say": "For in-scope businesses with revenue of fifty million dirhams or more, go-live was the first of January.",
+      "cap": "Go-live: *1 January 2027*."
+     },
+     {
+      "say": "The ledger shows four hundred and twenty invoices. Four hundred and twelve were sent.",
+      "cap": "Ledger *420*. Sent *412*."
+     },
+     {
+      "say": "Eight invoices are unexplained.",
+      "cap": "*8* to explain."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Each week, *reconcile:*",
+    "items": [
+     {
+      "t": "Count invoices in the ledger",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Count e-invoices sent",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Explain every gap",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Count the invoices in your ledger.",
+      "cap": "Count the *ledger*."
+     },
+     {
+      "say": "Count the e-invoices sent.",
+      "cap": "Count *sent*."
+     },
+     {
+      "say": "Then explain every gap, with an owner.",
+      "cap": "Explain *every gap*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Does your count *agree?*",
+    "disc": "General information only, not legal or tax advice. Our view. Source: UAE Ministry of Finance news, 10 May 2026. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP. Illustrative example, not a real company.",
+    "lines": [
+     {
+      "say": "Then month-end gaps are already explained. Our e-invoicing advisory helps set this up.",
+      "cap": "Our *e-invoicing* advisory sets up the check."
+     },
+     {
+      "say": "Want it running before month-end? Message us.",
+      "cap": "Want it for month-end? *Message us*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "2027-01-01-am-opening-balances-agree",
+ "date": "2027-01-01",
+ "service": "Accounting & MIS",
+ "format": "founder photo + checklist",
+ "video": {
+  "hookBg": "ivory",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 1 JAN 2027",
+    "head": "Last year closed. Does this year *open the same?*",
+    "lines": [
+     {
+      "say": "Do this year's opening balances agree with last year's closing balances?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "founder",
+    "mode": "photo",
+    "kicker": "OPENING BALANCES",
+    "bubble": {
+     "t": "Closing = *Opening*",
+     "at": 1
+    },
+    "lines": [
+     {
+      "say": "It sounds obvious, so it often goes unchecked.",
+      "cap": "It sounds obvious, so it often goes *unchecked*."
+     },
+     {
+      "say": "Each account should open where it closed.",
+      "cap": "Each account opens where it *closed*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW",
+    "head": "Before the *first report:*",
+    "items": [
+     {
+      "t": "Assume it carried over",
+      "at": 0,
+      "strikeAt": 1,
+      "strikeDt": 0.3
+     },
+     {
+      "t": "Compare every account",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Explain each difference",
+      "at": 2,
+      "keep": true
+     },
+     {
+      "t": "Lock last year",
+      "at": 3,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Don't assume it carried over.",
+      "cap": "Don't *assume* it carried over."
+     },
+     {
+      "say": "Compare every account, one by one.",
+      "cap": "Compare *every account*."
+     },
+     {
+      "say": "Explain each difference in writing.",
+      "cap": "Explain *each difference*."
+     },
+     {
+      "say": "Then lock last year, so nobody posts back into it.",
+      "cap": "Then *lock* last year."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "ACCOUNTING & MIS",
+    "q": "Did every account *carry over?*",
+    "disc": "General information only, not legal or tax advice. Our view.",
+    "lines": [
+     {
+      "say": "Then the first report starts from balances you can explain. Our accounting and M.I.S. advisory checks the roll-forward.",
+      "cap": "Our *accounting & MIS* advisory checks the roll-forward."
+     },
+     {
+      "say": "Opening balances off? Send us a WhatsApp.",
+      "cap": "Opening balances off? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

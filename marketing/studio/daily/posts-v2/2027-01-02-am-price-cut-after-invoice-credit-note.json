@@ -1,0 +1,113 @@
+{
+ "id": "2027-01-02-am-price-cut-after-invoice-credit-note",
+ "date": "2027-01-02",
+ "service": "E-invoicing readiness",
+ "format": "quiz + checklist",
+ "video": {
+  "hookBg": "white",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 2 JAN 2027",
+    "head": "A price cut after the invoice. *What follows?*",
+    "lines": [
+     {
+      "say": "A price cut after the e-invoice went out. What follows?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "quiz",
+    "kicker": "QUICK QUIZ",
+    "q": "Price *cut* after invoicing?",
+    "options": [
+     "Nothing",
+     "An e-credit note",
+     "A new invoice"
+    ],
+    "answer": 1,
+    "optsAt": 1,
+    "revealAt": 2,
+    "lines": [
+     {
+      "say": "The price is cut after the e-invoice was issued.",
+      "cap": "Price *reduced* after the e-invoice."
+     },
+     {
+      "say": "Is it nothing, an electronic credit note, or a new invoice?",
+      "cap": "*Nothing*, a *credit note*, or a *new invoice*?",
+      "pause": 2.4
+     },
+     {
+      "say": "For in-scope businesses, a listed trigger for an electronic credit note.",
+      "cap": "In scope? A listed *credit-note trigger*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "THE DECISION LISTS FOUR TRIGGERS",
+    "head": "In scope, a credit note when:",
+    "items": [
+     {
+      "t": "The transaction is cancelled",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "The price is reduced",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Money is returned",
+      "at": 2,
+      "keep": true
+     },
+     {
+      "t": "An error is corrected",
+      "at": 3,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "The decision lists four triggers.",
+      "cap": "Four *triggers*."
+     },
+     {
+      "say": "The transaction is cancelled, or the price is reduced.",
+      "cap": "*Cancelled*, or *price reduced*."
+     },
+     {
+      "say": "Money is returned in full or in part.",
+      "cap": "Money *returned*."
+     },
+     {
+      "say": "Or an error is corrected.",
+      "cap": "Or an *error* corrected."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "E-INVOICING READINESS",
+    "q": "Can your ERP *raise* a credit note?",
+    "disc": "General information only, not legal or tax advice. For in-scope businesses; source: Ministerial Decision No. 243 of 2025, Art. 6(2), UAE Ministry of Finance. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP.",
+    "lines": [
+     {
+      "say": "Test one credit note per trigger in your ERP.",
+      "cap": "Test *one credit note* per trigger."
+     },
+     {
+      "say": "Want your flow tested with us? Message us.",
+      "cap": "Want it tested? *Message us*."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}
