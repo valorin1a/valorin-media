@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:06,117
+Do this year's opening balances agree with last year's closing balances?
+
+2
+00:00:06,237 --> 00:00:09,738
+It sounds obvious, so it often goes unchecked.
+
+3
+00:00:09,858 --> 00:00:12,557
+Each account opens where it closed.
+
+4
+00:00:12,677 --> 00:00:14,905
+Don't assume it carried over.
+
+5
+00:00:15,025 --> 00:00:18,179
+Compare every account.
+
+6
+00:00:18,299 --> 00:00:21,174
+Explain each difference.
+
+7
+00:00:21,294 --> 00:00:25,159
+Then lock last year.
+
+8
+00:00:25,279 --> 00:00:34,826
+Our accounting & MIS advisory checks the roll-forward.
+
+9
+00:00:34,946 --> 00:00:38,450
+Opening balances off? Send us a WhatsApp.

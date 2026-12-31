@@ -1,0 +1,95 @@
+{
+ "id": "2027-01-07-am-letter-of-credit-basics",
+ "date": "2027-01-07",
+ "service": "Banking & financing",
+ "format": "founder photo + checklist",
+ "video": {
+  "hookBg": "sand",
+  "frame": "light",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "FINANCE IN 30S · 7 JAN 2027",
+    "head": "A supplier asks for a *letter of credit?*",
+    "lines": [
+     {
+      "say": "A supplier asks for a letter of credit. What is it?",
+      "nocap": true
+     }
+    ]
+   },
+   {
+    "type": "founder",
+    "mode": "photo",
+    "kicker": "LETTER OF CREDIT",
+    "bubble": {
+     "t": "The bank *promises to pay*",
+     "at": 1
+    },
+    "lines": [
+     {
+      "say": "A letter of credit is a bank's written promise to pay.",
+      "cap": "A bank's written *promise to pay*."
+     },
+     {
+      "say": "It pays the seller, if the documents meet its terms.",
+      "cap": "If the *documents* meet its terms."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "OUR VIEW, TERMS DIFFER BY BANK",
+    "head": "Before you *apply:*",
+    "items": [
+     {
+      "t": "Read the document terms",
+      "at": 0,
+      "keep": true
+     },
+     {
+      "t": "Check every date",
+      "at": 1,
+      "keep": true
+     },
+     {
+      "t": "Ask what the bank charges",
+      "at": 2,
+      "keep": true
+     }
+    ],
+    "lines": [
+     {
+      "say": "Read the document terms closely.",
+      "cap": "Read the *terms*."
+     },
+     {
+      "say": "Check every date, including expiry.",
+      "cap": "Check every *date*."
+     },
+     {
+      "say": "And ask what the bank charges.",
+      "cap": "Ask the *charges*."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "BANKING & FINANCING",
+    "q": "Do you know *the terms?*",
+    "disc": "General information only, not legal or tax advice. Our view; each bank sets its own terms. Valorin does not arrange, broker or guarantee financing.",
+    "lines": [
+     {
+      "say": "Then fewer document surprises. Our banking and financing advisory prepares your questions with you.",
+      "cap": "Our *banking & financing* advisory prepares these."
+     },
+     {
+      "say": "Meeting the bank soon? Talk to us first.",
+      "cap": "Meeting the bank soon? *Talk to us* first."
+     }
+    ]
+   }
+  ]
+ },
+ "series": "daily video (new look)"
+}

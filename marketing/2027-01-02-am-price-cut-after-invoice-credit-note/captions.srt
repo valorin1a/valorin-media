@@ -1,0 +1,39 @@
+1
+00:00:00,060 --> 00:00:04,214
+A price cut after the e-invoice went out. What follows?
+
+2
+00:00:04,334 --> 00:00:08,213
+Price reduced after the e-invoice.
+
+3
+00:00:08,333 --> 00:00:12,856
+Nothing, a credit note, or a new invoice?
+
+4
+00:00:15,376 --> 00:00:20,682
+In scope? A listed credit-note trigger.
+
+5
+00:00:20,802 --> 00:00:23,411
+Four triggers.
+
+6
+00:00:23,531 --> 00:00:28,011
+Cancelled, or price reduced.
+
+7
+00:00:28,131 --> 00:00:31,444
+Money returned.
+
+8
+00:00:31,564 --> 00:00:33,941
+Or an error corrected.
+
+9
+00:00:34,061 --> 00:00:38,121
+Test one credit note per trigger.
+
+10
+00:00:38,241 --> 00:00:41,494
+Want it tested? Message us.

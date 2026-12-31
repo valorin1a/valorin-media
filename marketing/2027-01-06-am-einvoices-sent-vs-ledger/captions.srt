@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:06,048
+Do the invoices in your sales ledger match the e-invoices you actually sent?
+
+2
+00:00:06,168 --> 00:00:14,227
+Go-live: 1 January 2027.
+
+3
+00:00:14,347 --> 00:00:20,478
+Ledger 420. Sent 412.
+
+4
+00:00:20,598 --> 00:00:23,567
+8 to explain.
+
+5
+00:00:23,687 --> 00:00:26,559
+Count the ledger.
+
+6
+00:00:26,679 --> 00:00:29,064
+Count sent.
+
+7
+00:00:29,184 --> 00:00:32,213
+Explain every gap.
+
+8
+00:00:32,333 --> 00:00:38,737
+Our e-invoicing advisory sets up the check.
+
+9
+00:00:38,857 --> 00:00:42,228
+Want it for month-end? Message us.

@@ -1,0 +1,35 @@
+1
+00:00:00,060 --> 00:00:04,047
+Petty cash is small. Who counts it, and how often?
+
+2
+00:00:04,167 --> 00:00:07,729
+Float: AED 2,000.
+
+3
+00:00:07,849 --> 00:00:13,225
+Receipts 1,640. Cash 300.
+
+4
+00:00:13,345 --> 00:00:16,289
+AED 60 unexplained.
+
+5
+00:00:16,409 --> 00:00:18,189
+Count on a set day.
+
+6
+00:00:18,309 --> 00:00:21,064
+Someone else counts.
+
+7
+00:00:21,184 --> 00:00:24,291
+Explain every difference.
+
+8
+00:00:24,411 --> 00:00:31,332
+Our audit & risk advisory helps review cash controls.
+
+9
+00:00:31,452 --> 00:00:34,640
+Want a cash controls review? Talk to us.

@@ -1,0 +1,39 @@
+1
+00:00:00,060 --> 00:00:05,366
+Issuing e-invoices is one half. Who handles the ones you receive?
+
+2
+00:00:05,486 --> 00:00:09,738
+Sales can issue e-invoices. What about our suppliers' invoices?
+
+3
+00:00:09,858 --> 00:00:14,978
+For in-scope businesses, recipients process them through the system too.
+
+4
+00:00:15,098 --> 00:00:17,139
+So accounts payable changes?
+
+5
+00:00:17,259 --> 00:00:21,435
+Yes. Someone needs to receive, check and post each one.
+
+6
+00:00:21,555 --> 00:00:24,355
+Name who receives.
+
+7
+00:00:24,475 --> 00:00:27,005
+Match to the order.
+
+8
+00:00:27,125 --> 00:00:29,484
+Post to the ledger.
+
+9
+00:00:29,604 --> 00:00:36,649
+Our e-invoicing advisory maps the receiving side.
+
+10
+00:00:36,769 --> 00:00:39,980
+Not sure who owns it? Send us a WhatsApp.
