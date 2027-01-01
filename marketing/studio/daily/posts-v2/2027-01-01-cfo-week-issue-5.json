@@ -1,0 +1,136 @@
+{
+ "id": "2027-01-01-cfo-week-issue-5",
+ "date": "2027-01-01",
+ "series": "The CFO Week (Friday bulletin, issue 5, big number theme)",
+ "service": "E-invoicing, tax, banking, accounting",
+ "format": "four-part bulletin",
+ "video": {
+  "hookBg": "white",
+  "frame": "report",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "THE CFO WEEK · ISSUE 5 · 1 JAN 2027",
+    "head": "Two UAE finance rules *start today*. Is your list ready?",
+    "lines": [
+     {
+      "say": "Two U A E finance rules start today. Is your list ready?",
+      "cap": "Two UAE rules *start today*. Is your *list ready*?"
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "LAST WEEK · 25 – 31 DEC",
+    "head": "Two dates *passed*",
+    "items": [
+     {
+      "t": "30 Dec: US Fed minutes",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     },
+     {
+      "t": "31 Dec: nine-month tax point*",
+      "keep": true,
+      "at": 1,
+      "dt": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "Last week: U S Fed minutes, and the nine month tax point for March year ends.",
+      "cap": "*30 Dec*: US Fed *minutes*. *31 Dec*: nine-month *tax point*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "DO NEXT WEEK",
+    "head": "Tick *these*",
+    "items": [
+     {
+      "t": "☐ Check first e-invoices",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     },
+     {
+      "t": "☐ List cash suppliers",
+      "keep": true,
+      "at": 0,
+      "dt": 0.9
+     },
+     {
+      "t": "☐ Match opening balances",
+      "keep": true,
+      "at": 0,
+      "dt": 1.8
+     }
+    ],
+    "lines": [
+     {
+      "say": "Do: check your first e-invoices, and list your cash suppliers. Then match opening balances.",
+      "cap": "Check *e-invoices*. List *cash suppliers*. Match *opening balances*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "AVOID NEXT WEEK",
+    "head": "Drop *these*",
+    "items": [
+     {
+      "t": "✕ Assuming 1 Jan is yours*",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     }
+    ],
+    "lines": [
+     {
+      "say": "Avoid assuming the first of January is everyone's date. Below fifty million dirhams, it's later.",
+      "cap": "*1 Jan* is not *everyone's* date. Below *AED 50m*, it is *later*."
+     }
+    ]
+   },
+   {
+    "type": "strike",
+    "kicker": "COMING UP",
+    "head": "Diary *dates*",
+    "items": [
+     {
+      "t": "Today: holiday, e-invoicing*",
+      "keep": true,
+      "at": 0,
+      "dt": 0
+     },
+     {
+      "t": "26–27 Jan: US Fed meets",
+      "keep": true,
+      "at": 0,
+      "dt": 1.6
+     }
+    ],
+    "lines": [
+     {
+      "say": "Today: the New Year holiday, and e-invoicing go-live. Next, the Fed meets on the twenty-sixth of January.",
+      "cap": "*Today*: holiday and *e-invoicing*. *26 Jan*: US Fed meets."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "h": "THE CFO WEEK",
+    "q": "Which one is *yours?*",
+    "disc": "*In-scope businesses, revenue AED 50m or more (MR 66 of 2026, MoF). Cash thresholds: MD 256 of 2026, MoF. Fed dates: federalreserve.gov. 31 Dec is our calculation, unless the FTA sets another date. General information only, not legal or tax advice. Valorin is an independent advisory firm, not affiliated with the FTA or MoF. Valorin is not an ASP.",
+    "lines": [
+     {
+      "say": "Which one is yours? Send us a WhatsApp, and we'll tell you what we'd do first.",
+      "cap": "Which one is *yours*? Send us a *WhatsApp*."
+     }
+    ]
+   }
+  ]
+ }
+}
